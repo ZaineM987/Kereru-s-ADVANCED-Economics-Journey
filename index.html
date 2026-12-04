@@ -1,0 +1,2432 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kererū's Advanced Economics &amp; Business Journey</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+    <!-- Macron-Verified Senior Secondary Typography: Lora (native bold 700) + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* =====================================================================
+           KERERŪ CANOPY PALETTE & SENIOR SECONDARY EDITORIAL ARCHITECTURE
+           QA Phase 6 Smartphone Scroll & Macron Typography Lock (Gold Master v1.0)
+           ===================================================================== */
+        html, body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: #f4f7f6;
+            color: #0f172a;
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            width: 100%; height: 100%;
+            overflow: hidden;
+            touch-action: pan-y;
+            user-select: none;
+            -webkit-user-select: none;
+            overscroll-behavior-y: none;
+        }
+
+        /* Rule 3: Lock Lora serif headings to native 700 weight for crisp macrons */
+        h1, h2, h3, .serif-heading {
+            font-family: 'Lora', Georgia, serif;
+            font-weight: 700 !important;
+            font-synthesis: none;
+            line-height: 1.25;
+            letter-spacing: -0.01em;
+        }
+
+        /* Rule 1: Iridescent Emerald-Teal Architectural Canopy Grid */
+        .canopy-grid {
+            background-color: #f4f7f6;
+            background-image:
+                radial-gradient(circle at 12% 8%, rgba(16, 185, 129, 0.12) 0%, transparent 45%),
+                radial-gradient(circle at 88% 16%, rgba(112, 26, 117, 0.06) 0%, transparent 42%),
+                linear-gradient(to right, rgba(6, 95, 70, 0.065) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(6, 95, 70, 0.065) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+            z-index: 0;
+        }
+
+        .canopy-spotlight {
+            position: absolute;
+            top: -12%;
+            left: -8%;
+            width: 340px;
+            height: 340px;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.14) 0%, rgba(112, 26, 117, 0.05) 48%, transparent 72%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Refined Composed Motion (Senior Secondary Standard) */
+        .animate-float {
+            animation: canopy-float 5.2s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes canopy-float {
+            0%, 100% { transform: translateY(0px) rotate(-0.6deg); }
+            50% { transform: translateY(-6px) rotate(0.6deg); }
+        }
+
+        .animate-composed-settle {
+            animation: composed-settle 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        @keyframes composed-settle {
+            0% { transform: scale(1); }
+            45% { transform: scale(1.05) translateY(-4px); }
+            100% { transform: scale(1.01) translateY(0); }
+        }
+
+        .animate-canopy-glow {
+            animation: canopy-glow 3.5s ease-in-out infinite alternate;
+        }
+        @keyframes canopy-glow {
+            0% { box-shadow: 0 4px 16px rgba(6, 95, 70, 0.12); }
+            100% { box-shadow: 0 6px 24px rgba(112, 26, 117, 0.18); }
+        }
+
+        .game-btn {
+            touch-action: pan-y;
+            box-shadow: 0 3px 0px rgba(15, 23, 42, 0.12), 0 4px 12px rgba(15, 23, 42, 0.06);
+            transition: transform 0.12s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+        }
+        .game-btn:active:not(:disabled) {
+            transform: translateY(3px) !important;
+            box-shadow: 0 0px 0px rgba(15, 23, 42, 0.12) !important;
+        }
+
+        .level-locked {
+            filter: grayscale(85%) opacity(0.62);
+            pointer-events: none;
+        }
+
+        .error-shake {
+            animation: subtle-shake 0.38s cubic-bezier(.36,.07,.19,.97) both;
+        }
+        @keyframes subtle-shake {
+            15%, 85% { transform: translate3d(-2px, 0, 0); }
+            30%, 70% { transform: translate3d(3px, 0, 0); }
+            50% { transform: translate3d(-4px, 0, 0); }
+        }
+
+        /* Screen Slide Transitions */
+        .screen-container {
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.38s ease-in-out;
+        }
+        .slide-in-right { transform: translateX(0%); opacity: 1; pointer-events: auto; }
+        .slide-out-left { transform: translateX(-100%); opacity: 0; pointer-events: none; }
+        .slide-out-right { transform: translateX(100%); opacity: 0; pointer-events: none; }
+
+        /* Tasteful Canopy-Motif Celebration Particles */
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            animation: canopy-pop 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            z-index: 100;
+            font-size: 1.45rem;
+        }
+        @keyframes canopy-pop {
+            0% { transform: translate(-50%, -50%) scale(0.55); opacity: 0.95; }
+            100% { transform: translate(var(--tx), var(--ty)) scale(1.2) rotate(var(--rot)); opacity: 0; }
+        }
+
+        /* Progress Milestone Indicators */
+        .milestone-filled {
+            opacity: 1;
+            color: #065f46;
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 4px rgba(6, 95, 70, 0.35));
+            transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .milestone-empty {
+            opacity: 0.28;
+            color: #94a3b8;
+            transform: scale(0.88);
+            transition: all 0.25s ease;
+        }
+
+        /* QA Phase 6 Smartphone Scroll Architecture */
+        .scroll-area {
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior-y: contain;
+            touch-action: pan-y !important;
+            overflow-y: auto !important;
+            overflow-x: hidden;
+            height: 100%;
+            scroll-behavior: smooth;
+        }
+        .scroll-area * {
+            touch-action: pan-y !important;
+        }
+        .scroll-area::-webkit-scrollbar { width: 8px; }
+        .scroll-area::-webkit-scrollbar-track { background: rgba(6, 95, 70, 0.06); border-radius: 999px; }
+        .scroll-area::-webkit-scrollbar-thumb { background: rgba(6, 95, 70, 0.38); border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+
+        /* Active TTS Visual Highlight */
+        .tts-active {
+            box-shadow: 0 0 0 4px rgba(112, 26, 117, 0.38) !important;
+            border-color: #701a75 !important;
+            transition: all 0.22s ease;
+        }
+
+        /* Editorial Case Brief Pointer */
+        .case-brief-bubble { position: relative; }
+        .case-brief-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 12px 12px 0;
+            border-style: solid;
+            border-color: #ffffff transparent transparent transparent;
+            width: 0;
+            z-index: 2;
+        }
+        .case-brief-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 15px 15px 0;
+            border-style: solid;
+            border-color: rgba(6, 95, 70, 0.35) transparent transparent transparent;
+            width: 0;
+            z-index: 1;
+        }
+
+        /* Four Subtle Low-Opacity Drifting Economic & Canopy Motifs */
+        .canopy-motif {
+            position: absolute;
+            opacity: 0.14;
+            animation: slow-drift linear infinite;
+            pointer-events: none;
+            z-index: 0;
+            filter: grayscale(15%);
+        }
+        @keyframes slow-drift {
+            from { transform: translateX(-14vw) rotate(0deg); }
+            to { transform: translateX(114vw) rotate(180deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Iridescent Canopy Architectural Grid Background -->
+    <div class="absolute inset-0 pointer-events-none overflow-hidden canopy-grid">
+        <div class="canopy-spotlight"></div>
+        <div class="canopy-motif" style="top: 12%; animation-duration: 72s; font-size: 2.1rem;">🌿</div>
+        <div class="canopy-motif" style="top: 34%; animation-duration: 86s; animation-delay: -24s; font-size: 2rem;">⚖️</div>
+        <div class="canopy-motif" style="top: 58%; animation-duration: 78s; animation-delay: -44s; font-size: 2.1rem;">📊</div>
+        <div class="canopy-motif" style="top: 78%; animation-duration: 92s; animation-delay: -15s; font-size: 2rem;">🚢</div>
+        <div class="absolute bottom-0 w-full h-1/3 bg-gradient-to-t from-emerald-950/[0.06] via-teal-900/[0.02] to-transparent"></div>
+    </div>
+
+    <!-- =======================================================================
+         NATIVE AOTEAROA WILDLIFE SVG TEMPLATES (Led by Flagship Kererū)
+         Note: Flagship Kererū gradients use __PREFIX__ placeholders scoped at mount
+         so Hub, Module 1, and Finale never share duplicate SVG gradient IDs.
+         ======================================================================= -->
+    <template id="svg-kereru">
+        <svg viewBox="0 0 120 120" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-xl" aria-label="Kererū emblem">
+            <defs>
+                <linearGradient id="__PREFIX__-kereru-head" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0d9488"/>
+                    <stop offset="55%" stop-color="#065f46"/>
+                    <stop offset="100%" stop-color="#115e59"/>
+                </linearGradient>
+                <linearGradient id="__PREFIX__-kereru-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#701a75"/>
+                    <stop offset="50%" stop-color="#881337"/>
+                    <stop offset="100%" stop-color="#065f46"/>
+                </linearGradient>
+                <linearGradient id="__PREFIX__-kereru-wing" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0f766e"/>
+                    <stop offset="65%" stop-color="#3f3f46"/>
+                    <stop offset="100%" stop-color="#581c87"/>
+                </linearGradient>
+            </defs>
+            <!-- Tail feathers -->
+            <path d="M26,78 L8,96 L22,102 L42,88 Z" fill="#1e293b"/>
+            <path d="M16,90 L26,95" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+            <!-- Crimson feet -->
+            <path d="M52,96 L50,108 M50,108 L44,111 M50,108 L55,112 M66,96 L67,108 M67,108 L62,112 M67,108 L73,111" stroke="#be123c" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+            <!-- Rounded body with crisp snow-white singlet -->
+            <ellipse cx="58" cy="70" rx="28" ry="27" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+            <!-- Iridescent bronze-plum neck & chest collar -->
+            <path d="M40,48 C48,36 74,36 82,52 C74,60 52,61 40,54 Z" fill="url(#__PREFIX__-kereru-sheen)"/>
+            <!-- Folded emerald-slate-plum wing -->
+            <path d="M31,64 C35,46 58,45 64,62 C68,75 50,92 32,84 C27,80 28,71 31,64 Z" fill="url(#__PREFIX__-kereru-wing)"/>
+            <path d="M36,68 C46,64 54,67 59,74" stroke="#5eead4" stroke-width="1.6" fill="none" opacity="0.65" stroke-linecap="round"/>
+            <!-- Iridescent teal-emerald head -->
+            <circle cx="72" cy="34" r="16" fill="url(#__PREFIX__-kereru-head)"/>
+            <!-- Crimson beak & eye ring -->
+            <path d="M86,31 L101,34 L86,38 Z" fill="#be123c"/>
+            <circle cx="77" cy="32" r="4" fill="#be123c"/>
+            <circle cx="77" cy="32" r="2.2" fill="#0f172a"/>
+            <circle cx="78" cy="31" r="0.8" fill="#ffffff"/>
+            <!-- Economics Balance Medallion on Singlet -->
+            <circle cx="71" cy="74" r="9" fill="#f0fdf4" stroke="#065f46" stroke-width="1.8"/>
+            <path d="M66,74 L76,74 M71,69 L71,79 M67.5,77 L74.5,77" stroke="#701a75" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+    </template>
+
+    <template id="svg-kekeno"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><path d="M12,84 C30,94 68,93 78,69 C88,42 74,22 60,26 C50,29 45,45 36,55 C22,70 12,70 12,84 Z" fill="#475569"/><path d="M40,70 C50,84 69,79 60,65 Z" fill="#334155"/><circle cx="65" cy="36" r="3" fill="#0f172a"/><circle cx="79" cy="33" r="3.5" fill="#0f172a"/><path d="M81,36 L93,40 M81,39 L91,45" stroke="#1e293b" stroke-width="1.5" stroke-linecap="round"/></svg></template>
+    <template id="svg-kiwi"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><path d="M42,74 L42,89 M37,89 L47,89 M60,74 L60,89 M55,89 L65,89" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/><ellipse cx="52" cy="56" rx="32" ry="23" fill="#5c4033"/><circle cx="28" cy="46" r="14" fill="#5c4033"/><path d="M15,50 Q8,64 5,78" stroke="#d6b48a" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="23" cy="43" r="2.4" fill="#0f172a"/></svg></template>
+    <template id="svg-piwakawaka"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><path d="M42,56 C42,41 52,32 66,32 C76,32 80,42 75,56 C70,70 52,74 42,56 Z" fill="#7c4a26"/><path d="M60,36 C70,36 74,46 69,56 Z" fill="#3f2718"/><ellipse cx="56" cy="51" rx="14" ry="9" fill="#ede4d3"/><path d="M75,46 L85,43 L78,51 Z" fill="#1e293b"/><circle cx="66" cy="41" r="2.6" fill="#0f172a"/><circle cx="67" cy="40" r="0.9" fill="#ffffff"/><path d="M46,56 C22,42 12,60 17,79 C31,70 46,74 56,65 Z" fill="#8f7358"/><path d="M17,79 C27,84 46,84 56,74" fill="none" stroke="#ffffff" stroke-width="2"/><path d="M51,70 L46,85 M56,70 L56,85" stroke="#1e293b" stroke-width="2"/></svg></template>
+    <template id="svg-kea"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><path d="M41,79 L41,90 M55,79 L55,90" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/><path d="M22,60 L8,84 L27,74 Z" fill="#3f5232"/><ellipse cx="46" cy="56" rx="24" ry="28" fill="#52643d"/><path d="M41,56 C55,56 60,70 46,74 Z" fill="#c2410c"/><circle cx="60" cy="36" r="17" fill="#52643d"/><path d="M74,31 C88,31 88,50 79,55 C84,45 79,40 74,40 Z" fill="#334155"/><circle cx="65" cy="33" r="2.4" fill="#0f172a"/></svg></template>
+    <template id="svg-whio"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><ellipse cx="49" cy="61" rx="33" ry="23" fill="#475569"/><circle cx="74" cy="41" r="14" fill="#475569"/><path d="M68,55 Q77,78 40,83 Z" fill="#7c2d12"/><path d="M84,36 Q96,41 87,45 Z" fill="#e2d9c8"/><circle cx="77" cy="36" r="2.4" fill="#facc15"/><circle cx="77" cy="36" r="1.2" fill="#0f172a"/></svg></template>
+    <template id="svg-tui"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><path d="M28,80 Q50,90 65,70 Q75,40 60,30 Q40,30 28,50 Z" fill="#0f3d3e"/><circle cx="56" cy="60" r="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/><circle cx="65" cy="36" r="2.2" fill="#0f172a"/><path d="M68,33 Q84,36 68,41 Z" fill="#0f172a"/></svg></template>
+    <template id="svg-ruru"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><ellipse cx="50" cy="65" rx="29" ry="24" fill="#5c4033"/><circle cx="50" cy="36" r="21" fill="#4a3020"/><circle cx="40" cy="36" r="7.5" fill="#eab308"/><circle cx="60" cy="36" r="7.5" fill="#eab308"/><circle cx="40" cy="36" r="3" fill="#0f172a"/><circle cx="60" cy="36" r="3" fill="#0f172a"/><path d="M46,45 L54,45 L50,53 Z" fill="#1e293b"/></svg></template>
+    <template id="svg-takahe"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><ellipse cx="45" cy="60" rx="33" ry="28" fill="#1e3a8a"/><ellipse cx="69" cy="41" rx="14" ry="17" fill="#0f766e"/><path d="M79,31 Q93,45 79,54 Z" fill="#be123c"/><circle cx="74" cy="36" r="2.4" fill="#0f172a"/><path d="M36,80 L36,94 M55,80 L55,94" stroke="#be123c" stroke-width="3.8" stroke-linecap="round"/></svg></template>
+    <template id="svg-kakapo"><svg viewBox="0 0 100 100" class="w-20 h-20 sm:w-28 sm:h-28 drop-shadow-lg"><ellipse cx="50" cy="56" rx="33" ry="37" fill="#4d7c0f"/><circle cx="50" cy="36" r="19" fill="#65a30d"/><path d="M45,41 L55,41 L50,50 Z" fill="#d6d3d1"/><circle cx="42" cy="33" r="2.4" fill="#0f172a"/><circle cx="58" cy="33" r="2.4" fill="#0f172a"/><path d="M18,56 Q9,70 18,84" stroke="#365314" stroke-width="3" fill="none" stroke-linecap="round"/></svg></template>
+
+    <!-- =======================================================================
+         TOP-RIGHT 5-CONTROL BAR (320px Non-Collision Verified: w-8 h-8 gap-1)
+         ======================================================================= -->
+    <div class="absolute top-2 sm:top-3 right-2 sm:right-4 z-[60] flex gap-1 sm:gap-2 pointer-events-auto items-center">
+        <button id="btn-educator" type="button" class="game-btn bg-fuchsia-900 hover:bg-fuchsia-800 text-white rounded-full w-8 h-8 sm:w-12 sm:h-12 flex items-center justify-center text-sm sm:text-xl border-2 border-white/90" title="Educator Notes, Voice &amp; Academic Framework" aria-label="Educator Notes">🎓</button>
+        <button id="btn-music" type="button" class="game-btn bg-teal-700 opacity-80 hover:opacity-100 text-white rounded-full w-8 h-8 sm:w-12 sm:h-12 flex items-center justify-center text-sm sm:text-xl border-2 border-white/90" title="Toggle Ambient Music (Off by default)" aria-label="Toggle Ambient Music">🎵</button>
+        <button id="btn-sfx" type="button" class="game-btn bg-emerald-800 hover:bg-emerald-700 text-white rounded-full w-8 h-8 sm:w-12 sm:h-12 flex items-center justify-center text-sm sm:text-xl border-2 border-white/90" title="Toggle Interactive Sound Effects (On)" aria-label="Toggle Sound Effects">🔔</button>
+        <button id="btn-speed" type="button" class="game-btn bg-teal-700 hover:bg-teal-600 text-white rounded-full px-2 sm:px-3.5 h-8 sm:h-12 flex items-center justify-center gap-1 text-xs sm:text-sm font-bold border-2 border-white/90" title="Speech Cadence: Normal 1.04x (Tap to change)" aria-label="Change Speech Speed">
+            <span id="speed-icon">🎙️</span>
+            <span id="speed-label" class="hidden sm:inline tracking-tight">Normal</span>
+        </button>
+        <button id="btn-speech" type="button" class="game-btn bg-emerald-800 hover:bg-emerald-700 text-white rounded-full w-8 h-8 sm:w-12 sm:h-12 flex items-center justify-center text-sm sm:text-xl border-2 border-white/90" title="Read Prompt Aloud / Stop Narration" aria-label="Read Prompt Aloud or Stop">🔊</button>
+    </div>
+
+    <!-- =======================================================================
+         MAIN HUB SCREEN
+         ======================================================================= -->
+    <div id="screen-hub" class="screen-container slide-in-right absolute inset-0 flex flex-col items-center pt-14 sm:pt-16 pb-3 z-20 pointer-events-none">
+        <div class="bg-white/95 px-4 py-4 sm:px-8 sm:py-6 rounded-2xl sm:rounded-3xl shadow-xl border-2 sm:border-4 border-emerald-800/20 mb-3 sm:mb-5 text-center max-w-4xl mx-3 sm:mx-4 z-10 shrink-0 relative overflow-hidden pointer-events-auto">
+            <!-- Signature Kererū Plumage Top Gradient Bar -->
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-700 via-teal-600 to-fuchsia-900"></div>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 pt-1">
+                <div id="hub-badge" class="shrink-0 bg-emerald-50/90 border-2 border-emerald-700/25 rounded-2xl p-1.5 shadow-inner animate-float">
+                    <div id="hub-kereru-mini"></div>
+                </div>
+                <div class="text-center sm:text-left min-w-0">
+                    <div class="inline-flex flex-wrap items-center justify-center sm:justify-start gap-1.5 bg-fuchsia-950/10 text-fuchsia-900 text-[11px] sm:text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-fuchsia-900/20 mb-1.5">
+                        <span>Ages 15–18 · NZC L6–8 · Core 50 Economics &amp; Business</span>
+                    </div>
+                    <!-- Rule 3: pt-1.5 pb-0.5 vertical clearance so macrons never clip on bg-clip-text -->
+                    <h1 class="text-xl sm:text-3xl lg:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 via-teal-700 to-fuchsia-900 pt-1.5 pb-0.5 serif-heading">Kererū's Advanced Economics &amp; Business Journey</h1>
+                    <p class="text-slate-700 text-xs sm:text-base font-medium mt-1 leading-relaxed" id="hub-instruction">Kia ora! Join Kererū to analyse 50 senior secondary Economics and Business case briefs across Aotearoa and global markets—weighing scarcity, monetary policy, global trade, and kaitiakitanga.</p>
+                </div>
+            </div>
+        </div>
+        <div id="map-nodes" class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 relative z-10 w-full max-w-5xl px-3 sm:px-4 overflow-y-auto scroll-area flex-1 min-h-0 pb-36 sm:pb-16 pointer-events-auto"></div>
+    </div>
+
+    <!-- =======================================================================
+         LEVEL PLAY SCREEN (pt-24 clearance + max-w-[40%] top-left stack for 320px)
+         ======================================================================= -->
+    <div id="screen-level" class="screen-container slide-out-right absolute inset-0 flex flex-col z-10 pt-24 sm:pt-24 pointer-events-none">
+        <!-- Top-Left Back + Progress Stack (capped at max-w-[40%] sm:max-w-[50%] for 320px clearance) -->
+        <div class="absolute top-2 sm:top-3 left-2 sm:left-4 z-50 flex flex-col sm:flex-row items-start sm:items-center gap-1.5 sm:gap-3 pointer-events-auto max-w-[40%] sm:max-w-[50%]">
+            <button id="btn-back" type="button" class="game-btn bg-slate-800 hover:bg-slate-700 text-white rounded-full px-3 py-1.5 sm:px-5 sm:py-2 font-bold text-xs sm:text-base border-2 border-white/90 whitespace-nowrap">⬅️ Module Map</button>
+            <div id="level-progress" class="bg-white/95 rounded-full px-2.5 sm:px-3.5 py-1 sm:py-1.5 flex items-center gap-1.5 shadow border-2 border-emerald-700/25 min-h-[26px] sm:min-h-[38px] flex-wrap"></div>
+        </div>
+
+        <!-- Scrollable Level Play Area -->
+        <div class="relative flex-1 min-h-0 flex flex-col items-center justify-start px-3 sm:px-6 pb-4 overflow-y-auto scroll-area z-10 w-full pointer-events-auto" id="level-playarea">
+            <div class="flex flex-col items-center justify-center w-full relative shrink-0 max-w-4xl mx-auto">
+                <!-- Concept Metadata Pill + SOLO Badge -->
+                <div class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mb-2.5">
+                    <span id="concept-badge" class="bg-emerald-900/10 text-emerald-900 border border-emerald-800/20 text-[11px] sm:text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full"></span>
+                    <span id="solo-badge" class="bg-fuchsia-900/10 text-fuchsia-900 border border-fuchsia-900/20 text-[11px] sm:text-xs font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full"></span>
+                </div>
+
+                <!-- Case Brief Card (Tap to replay audio) -->
+                <div id="instruction-box" class="case-brief-bubble bg-white/95 p-4 sm:p-6 rounded-2xl sm:rounded-3xl shadow-lg border-2 sm:border-4 border-emerald-700/30 text-left sm:text-center w-full mb-5 sm:mb-6 transition-all duration-200 z-20 cursor-pointer" title="Tap to read case brief aloud">
+                    <p id="level-instruction" class="text-base sm:text-xl lg:text-2xl font-bold text-slate-900 leading-relaxed serif-heading"></p>
+                </div>
+
+                <!-- Companion Wildlife SVG & Visual Anchor -->
+                <div class="flex items-center justify-center gap-4 sm:gap-7 mb-3.5 sm:mb-5">
+                    <div id="level-character" class="z-10 transform origin-bottom filter drop-shadow-lg"></div>
+                    <div id="level-visual" class="bg-white/95 p-3 sm:p-5 rounded-2xl shadow-md border-2 border-teal-700/25 flex items-center justify-center min-w-[74px] min-h-[74px] sm:min-w-[96px] sm:min-h-[96px] animate-canopy-glow text-4xl sm:text-5xl"></div>
+                </div>
+
+                <!-- Dual-Coded Germane Feedback Banner (#field-clue-banner) -->
+                <div id="field-clue-banner" class="hidden w-full max-w-3xl mb-3.5 sm:mb-4 rounded-2xl border-2 px-4 py-3 sm:px-5 sm:py-3.5 text-sm sm:text-base font-medium leading-relaxed shadow-sm transition-all duration-200" role="status" aria-live="polite">
+                    <div id="field-clue-label" class="text-xs font-extrabold uppercase tracking-wider mb-1"></div>
+                    <p id="field-clue-text"></p>
+                </div>
+            </div>
+
+            <!-- Subtle Mobile Swipe Cue -->
+            <div class="text-[11px] sm:text-xs font-semibold text-emerald-900/80 bg-emerald-100/80 px-3 py-1 rounded-full border border-emerald-700/20 mb-2.5 shrink-0 flex items-center gap-1.5">
+                <span>↕️</span>
+                <span>Swipe vertically to inspect all three analyses · Tap 🔊 per option</span>
+            </div>
+
+            <!-- Options Container -->
+            <div id="level-options" class="flex flex-col w-full max-w-3xl gap-2.5 sm:gap-3.5 shrink-0 px-0.5 sm:px-1"></div>
+
+            <!-- QA Phase 6 Bottom Scroll Cushion (h-[45svh] + min-h fallback) -->
+            <div class="w-full min-h-[260px] h-[45vh] h-[45svh] shrink-0 pointer-events-none"></div>
+        </div>
+
+        <!-- Loading / Transition Overlay -->
+        <div id="loading-overlay" class="absolute inset-0 bg-slate-900/70 backdrop-blur-sm z-[55] hidden flex-col items-center justify-center transition-opacity duration-200 opacity-0 pointer-events-none">
+            <div class="text-5xl mb-3 animate-pulse">📊</div>
+            <h3 class="text-xl sm:text-2xl text-white bg-emerald-900/95 px-6 py-3 rounded-full shadow-xl border-2 border-emerald-400/50 serif-heading">Loading Next Case Brief...</h3>
+        </div>
+    </div>
+
+    <!-- =======================================================================
+         MODULE COMPLETE MODAL
+         ======================================================================= -->
+    <div id="modal-success" class="absolute inset-0 bg-slate-900/60 flex items-center justify-center z-[70] hidden backdrop-blur-sm pointer-events-auto">
+        <div class="bg-white p-6 sm:p-9 rounded-3xl shadow-2xl border-2 sm:border-4 border-emerald-700/40 text-center max-w-md mx-4 transform transition-transform scale-95 relative overflow-hidden" id="success-box">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-700 via-teal-600 to-fuchsia-900"></div>
+            <div class="text-5xl sm:text-6xl mb-4">🌿📊</div>
+            <h2 class="text-2xl sm:text-3xl text-emerald-900 mb-2 serif-heading" id="success-title">Ka pai! Module Complete</h2>
+            <p class="text-sm sm:text-base font-medium text-slate-700 mb-6 leading-relaxed" id="success-msg">You have integrated all five disciplinary models in this module and unlocked the next stage of the canopy.</p>
+            <button id="btn-next" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-base sm:text-lg py-3.5 px-7 rounded-full border-2 border-white w-full">Return to Module Map</button>
+        </div>
+    </div>
+
+    <!-- =======================================================================
+         FINALE MODAL (Led by Uniquely Scoped Flagship Kererū SVG)
+         ======================================================================= -->
+    <div id="modal-finale" class="absolute inset-0 bg-slate-900/75 flex items-center justify-center z-[70] hidden backdrop-blur-sm pointer-events-auto">
+        <div class="bg-white p-6 sm:p-10 rounded-3xl shadow-2xl border-2 sm:border-4 border-fuchsia-900/35 text-center max-w-lg mx-4 transform transition-transform scale-95 relative overflow-hidden" id="finale-box">
+            <div class="absolute top-0 left-0 w-full h-2.5 bg-gradient-to-r from-emerald-700 via-teal-600 to-fuchsia-900"></div>
+            <div id="finale-kereru" class="flex justify-center mb-3 animate-float"></div>
+            <h2 class="text-2xl sm:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-emerald-800 via-teal-700 to-fuchsia-900 pt-1.5 pb-0.5 mb-2 serif-heading">Tino Pai Rawa Atu!</h2>
+            <p class="text-sm sm:text-base font-medium text-slate-700 mb-6 leading-relaxed">You have completed all 50 senior secondary Economics and Business case briefs across Aotearoa and global markets—demonstrating Multistructural, Relational, and Extended Abstract mastery.</p>
+            <button id="btn-restart" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-base sm:text-lg py-3.5 px-7 rounded-full border-2 border-white w-full">Reset &amp; Replay Journey</button>
+        </div>
+    </div>
+
+    <!-- =======================================================================
+         EDUCATOR NOTES MODAL (6 Peer-Reviewed Citations, Voice, Auto-Read, QA Unlock)
+         ======================================================================= -->
+    <div id="modal-educator" class="absolute inset-0 bg-slate-900/65 flex items-center justify-center z-[80] hidden backdrop-blur-sm pointer-events-auto">
+        <div class="bg-white p-5 sm:p-8 rounded-3xl shadow-2xl border-2 sm:border-4 border-emerald-800/30 max-w-3xl mx-3 sm:mx-4 transform transition-transform scale-95 max-h-[88vh] overflow-y-auto scroll-area relative" id="educator-box">
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-emerald-700 via-teal-600 to-fuchsia-900"></div>
+            <h2 class="text-2xl sm:text-3xl text-emerald-900 mb-2 text-center pt-1.5 pb-0.5 serif-heading">Educator Notes &amp; Senior Secondary Framework</h2>
+            <p class="text-xs sm:text-sm text-slate-600 text-center mb-5 font-medium">Kererū Journeys (Ages 15–18) · NZC Levels 6–8 · Years 11–13 · NCEA L1–3 / Year 11 Foundational Award [2028] / NZCE [2029] / NZACE [2030]</p>
+
+            <!-- Audio, Voice, Redundancy-Effect Control & QA Panel -->
+            <div class="bg-slate-50 border-2 border-emerald-700/20 rounded-2xl p-4 mb-5 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-900">Pure English Equivalent Single-Voice Engine</span>
+                    <span id="active-voice-badge" class="text-xs font-semibold bg-emerald-100 text-emerald-900 px-2.5 py-1 rounded-full border border-emerald-700/20">Detecting voice...</span>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-2">
+                    <select id="voice-select" class="flex-1 bg-white border-2 border-slate-300 rounded-xl px-3 py-2 text-xs sm:text-sm font-medium text-slate-800 focus:outline-none focus:border-emerald-700" aria-label="Select Speech Voice"></select>
+                    <button id="btn-test-voice" type="button" class="game-btn bg-teal-700 hover:bg-teal-600 text-white font-bold text-xs sm:text-sm px-4 py-2 rounded-xl border-2 border-white shrink-0">🔊 Test Voice</button>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-2.5 border-t border-slate-200">
+                    <label for="toggle-autoread" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-800 cursor-pointer select-none">
+                        <input id="toggle-autoread" type="checkbox" checked class="w-4 h-4 accent-emerald-700 rounded cursor-pointer">
+                        <span>Auto-Read Case Briefs on Load (Redundancy-Effect Control)</span>
+                    </label>
+                    <button id="btn-qa-unlock" type="button" class="game-btn bg-fuchsia-900/10 hover:bg-fuchsia-900/20 text-fuchsia-950 font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl border border-fuchsia-900/25">🔓 QA Unlock All</button>
+                </div>
+            </div>
+
+            <!-- Pedagogical & Engineering Rationale -->
+            <div class="text-slate-800 space-y-3 mb-5 text-xs sm:text-sm leading-relaxed">
+                <p><strong>1. Avoiding Expertise Reversal &amp; Applying Guidance Fading:</strong> Rather than elementary definitions, all 50 concepts are authored as 28–48 word multi-variable Aotearoa and global case briefs scaling across <strong>SOLO Taxonomy</strong>: Modules 1–2 (<em>Multistructural / Achieved</em>), Modules 3–8 (<em>Relational / Merit</em>), and Modules 9–10 (<em>Extended Abstract / Excellence</em>). Incorrect choices represent plausible academic misconceptions and trigger an <em>Analytical Hint</em>; correct choices deliver a collegial <em>Principle Synthesis</em>.</p>
+                <p><strong>2. Pure English Equivalent Audio &amp; Decoupled Audio Engine:</strong> Authentic macron-verified Te Reo Māori kupu (<em>Kererū</em>, <em>Aotearoa</em>, <em>kaitiakitanga</em>, <em>tikanga</em>, <em>mahinga kai</em>, <em>pākihi</em>, <em>Papatūānuku</em>) stay visible on screen for cultural literacy, while <code>sanitizeForSpeech()</code> maps 100% of Te Reo Māori phrases and economic formulas into grammatically smooth English so one Aotearoa-prioritised voice narrates without distortion. Background music (92 BPM, off by default) and SFX (on by default) operate independently.</p>
+            </div>
+
+            <!-- Required Peer-Reviewed Academic References (All 6 Works) -->
+            <div class="bg-emerald-50/70 border-2 border-emerald-800/15 rounded-2xl p-4 mb-6">
+                <h3 class="text-sm sm:text-base text-emerald-950 mb-2.5 serif-heading">Peer-Reviewed Academic References</h3>
+                <ol class="list-decimal pl-5 space-y-2 text-[11px] sm:text-xs text-slate-700 leading-relaxed">
+                    <li><strong>Primary Modern CLT Synthesis:</strong> Sweller, J., van Merriënboer, J. J. G., &amp; Paas, F. (2019). Cognitive Architecture and Instructional Design: 20 Years Later. <em>Educational Psychology Review</em>, 31(2), 261–292. https://doi.org/10.1007/s10648-019-09465-5</li>
+                    <li><strong>Foundational CLT Architecture (1998):</strong> Sweller, J., van Merriënboer, J. J. G., &amp; Paas, F. (1998). Cognitive Architecture and Instructional Design. <em>Educational Psychology Review</em>, 10(3), 251–296. https://doi.org/10.1023/A:1022193728205</li>
+                    <li><strong>Foundational CLT Problem-Solving Study (1988):</strong> Sweller, J. (1988). Cognitive Load During Problem Solving: Effects on Learning. <em>Cognitive Science</em>, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4</li>
+                    <li><strong>Senior Learner Extension — Expertise Reversal Effect:</strong> Kalyuga, S., Ayres, P., Chandler, P., &amp; Sweller, J. (2003). The Expertise Reversal Effect. <em>Educational Psychologist</em>, 38(1), 23–31. https://doi.org/10.1207/S15326985EP3801_4</li>
+                    <li><strong>Senior Learner Extension — Guidance Fading &amp; Self-Explanation:</strong> Renkl, A., &amp; Atkinson, R. K. (2003). Structuring the Transition From Example Study to Problem Solving in Cognitive Skill Acquisition: A Cognitive Load Perspective. <em>Educational Psychologist</em>, 38(1), 15–22. https://doi.org/10.1207/S15326985EP3801_3</li>
+                    <li><strong>Senior Secondary Assessment Progression (NZQA Alignment):</strong> Biggs, J. B., &amp; Collis, K. F. (1982). <em>Evaluating the Quality of Learning: The SOLO Taxonomy (Structure of the Observed Learning Outcome)</em>. Academic Press.</li>
+                </ol>
+            </div>
+
+            <button id="btn-close-educator" type="button" class="game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-base sm:text-lg py-3 px-6 rounded-full border-2 border-white w-full">Return to Journey</button>
+        </div>
+    </div>
+
+    <script>
+        /* =====================================================================
+           1. GLOBAL STATE, CONCURRENCY GUARDS & TRACKED TIMERS
+           ===================================================================== */
+        const GameState = {
+            unlockedLevel: 1,
+            currentLevelObj: null,
+            currentScreen: 'hub',
+            currentQuestionIndex: 0,
+            isTransitioning: false,
+            autoReadEnabled: true,
+            qaUnlockAll: false
+        };
+
+        let levelTransitionTimer = null;
+        let loadingFadeTimer = null;
+        let isSpeechActive = false;
+
+        /**
+         * Clones the flagship Kererū SVG template with a unique gradient ID prefix
+         * so Hub, Module 1, and Finale never share duplicate SVG gradient IDs.
+         */
+        function getScopedKereruSvg(prefix) {
+            const tpl = document.getElementById('svg-kereru');
+            if (!tpl) return '';
+            return tpl.innerHTML.replace(/__PREFIX__/g, prefix);
+        }
+
+        /**
+         * Hides the dual-coded feedback banner cleanly across question changes and Hub returns.
+         */
+        function hideFieldClueBanner() {
+            const banner = document.getElementById('field-clue-banner');
+            if (banner) banner.classList.add('hidden');
+        }
+
+        /**
+         * Immediately clears tracked transition timers and resets the loading overlay
+         * so mid-transition escapes can never soft-lock the interface.
+         */
+        function hideLoadingOverlayImmediate() {
+            if (levelTransitionTimer) {
+                clearTimeout(levelTransitionTimer);
+                levelTransitionTimer = null;
+            }
+            if (loadingFadeTimer) {
+                clearTimeout(loadingFadeTimer);
+                loadingFadeTimer = null;
+            }
+            const loader = document.getElementById('loading-overlay');
+            if (loader) {
+                loader.classList.add('opacity-0', 'hidden', 'pointer-events-none');
+                loader.classList.remove('flex', 'pointer-events-auto');
+            }
+            GameState.isTransitioning = false;
+        }
+
+        /**
+         * Synchronises the QA Unlock All toggle label and visual state.
+         */
+        function resetQaUnlockButton() {
+            const btn = document.getElementById('btn-qa-unlock');
+            if (!btn) return;
+            if (GameState.qaUnlockAll) {
+                btn.innerText = '✅ All 10 Unlocked';
+                btn.className = 'game-btn bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl border border-emerald-800';
+            } else {
+                btn.innerText = '🔓 QA Unlock All';
+                btn.className = 'game-btn bg-fuchsia-900/10 hover:bg-fuchsia-900/20 text-fuchsia-950 font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl border border-fuchsia-900/25';
+            }
+        }
+
+        /**
+         * Unbiased Fisher-Yates shuffle eliminating answer-position bias.
+         */
+        function shuffleArray(sourceArray) {
+            const arr = sourceArray.slice();
+            for (let i = arr.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                const temp = arr[i];
+                arr[i] = arr[j];
+                arr[j] = temp;
+            }
+            return arr;
+        }
+
+        /* =====================================================================
+           2. SENIOR SECONDARY SPEECH PACING & PURE ENGLISH EQUIVALENT AUDIO ENGINE
+           ===================================================================== */
+        const SpeechPacing = {
+            modes: [
+                { rate: 1.04, pauseMs: 220, label: 'Normal', icon: '🎙️', title: 'Speech Cadence: Normal 1.04x (Default for Ages 15–18)' },
+                { rate: 0.92, pauseMs: 320, label: 'Steady', icon: '🧭', title: 'Speech Cadence: Steady 0.92x (Deliberate Analytical Pace)' },
+                { rate: 1.18, pauseMs: 170, label: 'Brisk', icon: '🚀', title: 'Speech Cadence: Brisk 1.18x (Rapid Review Pace)' }
+            ],
+            currentIndex: 0,
+            get current() { return this.modes[this.currentIndex]; },
+            cycle() {
+                this.currentIndex = (this.currentIndex + 1) % this.modes.length;
+                return this.current;
+            }
+        };
+
+        /**
+         * Rule 4: 100% Pure English Equivalent Speech Dictionary (sorted longest-key-first)
+         * Translates every Te Reo Māori term, greeting, regional name, and multi-word
+         * phrase into grammatically smooth English while keeping authentic macrons on screen.
+         */
+        const englishSpokenMap = {
+            "Aotearoa New Zealand": "New Zealand",
+            "Tino Pai Rawa Atu": "Outstanding work",
+            "Join Kererū": "Join the New Zealand wood pigeon",
+            "Kererū's": "the New Zealand wood pigeon's",
+            "Kererū": "New Zealand wood pigeon",
+            "Māori enterprise models": "indigenous New Zealand enterprise models",
+            "Papatūānuku": "Earth Mother",
+            "kaitiakitanga": "environmental guardianship",
+            "manaakitanga": "warm hospitality and care",
+            "mahinga kai": "traditional food-gathering areas",
+            "Pīwakawaka": "fantail bird",
+            "iwi-owned": "indigenous tribal-owned",
+            "Aotearoa": "New Zealand",
+            "Tino pai": "Excellent work",
+            "Tauranga": "Bay of Plenty",
+            "KiwiSaver": "Kiwi Saver",
+            "Kia ora": "Hello",
+            "Ka pai": "Well done",
+            "Waikato": "central North Island",
+            "Kākāpō": "New Zealand night parrot",
+            "Takahē": "takahe bird",
+            "tikanga": "ethical protocols",
+            "whānau": "extended family",
+            "pākihi": "enterprise",
+            "taonga": "treasured resource",
+            "Kekeno": "New Zealand fur seal",
+            "Mānuka": "Manuka",
+            "Kōwhai": "Kowhai",
+            "Māori": "indigenous New Zealand",
+            "Whio": "blue duck",
+            "Ruru": "morepork owl",
+            "hapū": "sub-tribal community",
+            "Tūī": "tui songbird",
+            "Kea": "alpine parrot",
+            "iwi": "indigenous tribe"
+        };
+
+        const sortedSpokenEntries = Object.entries(englishSpokenMap).sort((a, b) => b[0].length - a[0].length);
+
+        /**
+         * Sanitizes text for single-voice English TTS:
+         * 1. Replaces 100% of Te Reo Māori phrases longest-key-first.
+         * 2. Deduplicates parenthetical acronyms ("Official Cash Rate (OCR)" -> "Official Cash Rate").
+         * 3. Expands economics/finance acronyms, currencies, signed percentages, math symbols, and numeric ranges.
+         * 4. Cleans duplicate articles ("the the") and phonetic "a/an" mismatches.
+         */
+        function sanitizeForSpeech(text) {
+            if (!text) return "";
+            let safeText = String(text);
+
+            // Step 1: Replace Te Reo Māori kupu longest-key-first using Unicode-safe boundaries
+            for (const [key, value] of sortedSpokenEntries) {
+                const escapedKey = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                const pattern = new RegExp(`(^|[^a-zA-ZāēīōūĀĒĪŌŪ])(${escapedKey})(?=[^a-zA-ZāēīōūĀĒĪŌŪ]|$)`, 'gi');
+                safeText = safeText.replace(pattern, `$1${value}`);
+            }
+
+            // Step 2: Deduplicate parenthetical acronyms so TTS does not read both full form and initials
+            safeText = safeText.replace(/([A-Za-z][A-Za-z\s-]{3,})\s*\(([A-Z0-9&]{2,6})\)/g, '$1');
+
+            // Step 3: Economics & Finance currency, math, signed percentage, and numeric range prosody
+            safeText = safeText.replace(/US\$(\d+(?:,\d{3})*(?:\.\d+)?)/g, '$1 U S dollars');
+            safeText = safeText.replace(/NZ\$(\d+(?:,\d{3})*(?:\.\d+)?)/g, '$1 New Zealand dollars');
+            safeText = safeText.replace(/-\$(\d+(?:,\d{3})*(?:\.\d+)?)/g, 'minus $1 dollars');
+            safeText = safeText.replace(/\+\s*(\d+(?:\.\d+)?)%/g, 'plus $1 percent');
+            safeText = safeText.replace(/-\s*(\d+(?:\.\d+)?)%/g, 'minus $1 percent');
+            safeText = safeText.replace(/(\d+(?:\.\d+)?)\s*[–-]\s*(\d+(?:\.\d+)?)%/g, '$1 to $2 percent');
+            safeText = safeText.replace(/(\d+)\s*[–]\s*(\d+)/g, '$1 to $2');
+            safeText = safeText.replace(/\s*×\s*/g, ' times ');
+            safeText = safeText.replace(/\s*÷\s*/g, ' divided by ');
+            safeText = safeText.replace(/\s+\+\s+/g, ' plus ');
+            safeText = safeText.replace(/\s+-\s+/g, ' minus ');
+            safeText = safeText.replace(/\s*=\s*/g, ' equals ');
+            safeText = safeText.replace(/\s+\/\s+/g, ' or ');
+
+            // Step 4: Expand standalone economics & business acronyms for crisp speech prosody
+            const acronymMap = {
+                'NCEA': 'N C E A',
+                'R&D': 'research and development',
+                'B2B': 'business to business',
+                'SaaS': 'software as a service',
+                'CNC': 'computer controlled',
+                'KPIs': 'key performance indicators',
+                'ROI': 'return on investment',
+                'NZD': 'New Zealand dollar',
+                'USD': 'U S dollar',
+                'OCR': 'Official Cash Rate',
+                'CPI': 'Consumer Price Index',
+                'CLV': 'Customer Lifetime Value',
+                'JIT': 'Just-in-Time',
+                'MVPs': 'Minimum Viable Products',
+                'MVP': 'Minimum Viable Product',
+                'ETS': 'Emissions Trading Scheme',
+                'CSR': 'Corporate Social Responsibility',
+                'TCO': 'Total Cost of Ownership',
+                'GST': 'Goods and Services Tax'
+            };
+            for (const [abbr, spoken] of Object.entries(acronymMap)) {
+                const escapedAbbr = abbr.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                safeText = safeText.replace(new RegExp(`(^|[^A-Za-z0-9])(${escapedAbbr})(?=[^A-Za-z0-9]|$)`, 'g'), `$1${spoken}`);
+            }
+
+            // Step 5: Normalize dashes, separators, and decorative quotes into natural speech pauses
+            safeText = safeText.replace(/\s*[—–]\s*/g, ', ');
+            safeText = safeText.replace(/·/g, ', ');
+            safeText = safeText.replace(/(^|[^a-zA-Z])'([^']+)'(?=[^a-zA-Z]|$)/g, '$1$2');
+            safeText = safeText.replace(/"/g, '');
+
+            // Step 6: Clean duplicate articles ("the the" -> "the", "a the" -> "the")
+            safeText = safeText.replace(/\b(the)\s+\1\b/gi, '$1');
+            safeText = safeText.replace(/\b(a|an)\s+the\b/gi, 'the');
+
+            // Step 7: Phonetic-aware a/an cleanup
+            safeText = safeText.replace(/\ban\s+([bcdfghjklmnpqrstvwxyz])/gi, (match, nextChar, offset, full) => {
+                const slice = full.slice(offset + 3).toLowerCase();
+                if (/^(honest|hour|heir|honor)/.test(slice)) return match;
+                return (match[0] === 'A' ? 'A ' : 'a ') + nextChar;
+            });
+            safeText = safeText.replace(/\ba\s+([aeiou])/gi, (match, nextChar, offset, full) => {
+                const slice = full.slice(offset + 2).toLowerCase();
+                if (/^(uni|use|user|useful|eu|one|once|ut|u\s+s)/.test(slice)) return match;
+                return (match[0] === 'A' ? 'An ' : 'an ') + nextChar;
+            });
+
+            return safeText.replace(/\s{2,}/g, ' ').trim();
+        }
+
+        let currentVoice = null;
+        let rankedVoices = [];
+        let activeUtterance = null;
+        let speechTimeout = null;
+        let speechFallbackTimer = null;
+        let currentSpeechSession = 0;
+
+        /**
+         * Updates the top-right #btn-speech icon between 🔊 (idle) and ⏹️ (active narration).
+         */
+        function updateSpeechButtonUI(active) {
+            isSpeechActive = active;
+            const btn = document.getElementById('btn-speech');
+            if (!btn) return;
+            if (active) {
+                btn.innerText = '⏹️';
+                btn.title = 'Stop Narration';
+                btn.classList.remove('bg-emerald-800', 'hover:bg-emerald-700');
+                btn.classList.add('bg-fuchsia-900', 'hover:bg-fuchsia-800');
+            } else {
+                btn.innerText = '🔊';
+                btn.title = 'Read Prompt Aloud';
+                btn.classList.remove('bg-fuchsia-900', 'hover:bg-fuchsia-800');
+                btn.classList.add('bg-emerald-800', 'hover:bg-emerald-700');
+            }
+        }
+
+        /**
+         * Scores installed browser English voices prioritising Aotearoa NZ & Commonwealth natural female voices.
+         */
+        function scoreVoiceForAotearoa(voice) {
+            if (!voice || !voice.lang) return -999;
+            const lang = voice.lang.replace('_', '-').toLowerCase();
+            if (!lang.startsWith('en')) return -999;
+
+            let score = 0;
+            if (lang === 'en-nz') score += 100;
+            else if (lang === 'en-au') score += 80;
+            else if (lang === 'en-gb') score += 65;
+            else if (lang === 'en-ie' || lang === 'en-za') score += 50;
+            else if (lang === 'en-us') score += 30;
+            else score += 15;
+
+            const nameLower = (voice.name || '').toLowerCase();
+            const preferredFemale = ['aria', 'molly', 'natasha', 'hayley', 'catherine', 'karen', 'hazel', 'sonia', 'libby', 'samantha', 'moira', 'fiona', 'serena', 'google uk english female', 'google us english'];
+            if (preferredFemale.some(p => nameLower.includes(p))) score += 35;
+
+            if (/(female|natural|neural|online)/i.test(nameLower)) score += 20;
+            if (/(male|mitchell|william|ryan|george|daniel|gordon|james|david|mark|alex|fred|guy|christopher)/i.test(nameLower) && !nameLower.includes('female')) {
+                score -= 35;
+            }
+            return score;
+        }
+
+        function updateVoiceUI() {
+            const badge = document.getElementById('active-voice-badge');
+            const select = document.getElementById('voice-select');
+            if (badge) {
+                badge.innerText = currentVoice
+                    ? `${currentVoice.name} (${currentVoice.lang})`
+                    : 'System Default English';
+            }
+            if (select) {
+                select.innerHTML = '';
+                if (!rankedVoices.length) {
+                    const opt = document.createElement('option');
+                    opt.value = '';
+                    opt.textContent = 'Default Browser Speech Engine';
+                    select.appendChild(opt);
+                    return;
+                }
+                rankedVoices.forEach((v, idx) => {
+                    const opt = document.createElement('option');
+                    opt.value = String(idx);
+                    opt.textContent = `${v.name} [${v.lang}]`;
+                    if (currentVoice && v.name === currentVoice.name && v.lang === currentVoice.lang) {
+                        opt.selected = true;
+                    }
+                    select.appendChild(opt);
+                });
+            }
+        }
+
+        function loadVoices() {
+            try {
+                if (!('speechSynthesis' in window)) {
+                    updateVoiceUI();
+                    return;
+                }
+                const allVoices = window.speechSynthesis.getVoices() || [];
+                const englishVoices = allVoices.filter(v => v.lang && v.lang.toLowerCase().startsWith('en'));
+                rankedVoices = englishVoices
+                    .map(v => ({ voice: v, score: scoreVoiceForAotearoa(v) }))
+                    .sort((a, b) => b.score - a.score)
+                    .map(item => item.voice);
+
+                if (rankedVoices.length > 0) {
+                    const stillValid = currentVoice && rankedVoices.some(v => v.name === currentVoice.name && v.lang === currentVoice.lang);
+                    if (!stillValid) currentVoice = rankedVoices[0];
+                }
+                updateVoiceUI();
+            } catch (err) {
+                updateVoiceUI();
+            }
+        }
+
+        try {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.onvoiceschanged = loadVoices;
+                loadVoices();
+            }
+        } catch (err) {
+            // Safe fallback if browser restricts speechSynthesis events
+        }
+
+        function clearAllTtsHighlights() {
+            const box = document.getElementById('instruction-box');
+            if (box) box.classList.remove('tts-active');
+            const banner = document.getElementById('field-clue-banner');
+            if (banner) banner.classList.remove('tts-active');
+            document.querySelectorAll('.option-answer-btn.tts-active').forEach(el => el.classList.remove('tts-active'));
+        }
+
+        function stopSpeech() {
+            currentSpeechSession++;
+            if (speechTimeout) {
+                clearTimeout(speechTimeout);
+                speechTimeout = null;
+            }
+            if (speechFallbackTimer) {
+                clearTimeout(speechFallbackTimer);
+                speechFallbackTimer = null;
+            }
+            try {
+                if ('speechSynthesis' in window) {
+                    window.speechSynthesis.cancel();
+                }
+            } catch (err) {
+                // Ignore synthesis cancel errors on unsupported webviews
+            }
+            clearAllTtsHighlights();
+            updateSpeechButtonUI(false);
+            activeUtterance = null;
+        }
+
+        /**
+         * Speaks sanitized English text in one continuous voice with chunking and visual highlighting.
+         */
+        function speak(text, onEndCallback = null, highlightTargetEl = null) {
+            if (!('speechSynthesis' in window)) {
+                if (typeof onEndCallback === 'function') setTimeout(onEndCallback, 900);
+                return;
+            }
+
+            stopSpeech();
+            const sessionId = currentSpeechSession;
+
+            speechTimeout = setTimeout(() => {
+                if (sessionId !== currentSpeechSession) return;
+                if (!currentVoice) loadVoices();
+
+                try {
+                    if (window.speechSynthesis.paused) {
+                        window.speechSynthesis.resume();
+                    }
+                } catch (err) { /* ignore */ }
+
+                const cleanText = sanitizeForSpeech(text);
+                if (!cleanText) {
+                    if (typeof onEndCallback === 'function') onEndCallback();
+                    return;
+                }
+
+                const rawChunks = cleanText.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [cleanText];
+                const chunks = rawChunks.map(c => c.trim()).filter(Boolean);
+                const pacing = SpeechPacing.current;
+                let callbackFired = false;
+
+                const finishAll = () => {
+                    if (sessionId !== currentSpeechSession) return;
+                    if (speechFallbackTimer) {
+                        clearTimeout(speechFallbackTimer);
+                        speechFallbackTimer = null;
+                    }
+                    clearAllTtsHighlights();
+                    updateSpeechButtonUI(false);
+                    activeUtterance = null;
+                    if (!callbackFired && typeof onEndCallback === 'function') {
+                        callbackFired = true;
+                        onEndCallback();
+                    }
+                };
+
+                if (typeof onEndCallback === 'function') {
+                    const wordCount = cleanText.split(/\s+/).length;
+                    const msPerWord = Math.round(460 / pacing.rate);
+                    const totalPauseMs = Math.max(0, chunks.length - 1) * pacing.pauseMs;
+                    const estimatedMs = Math.max(2400, wordCount * msPerWord + totalPauseMs + 950);
+                    speechFallbackTimer = setTimeout(finishAll, estimatedMs);
+                }
+
+                const highlightEl = highlightTargetEl || (GameState.currentScreen === 'level' ? document.getElementById('instruction-box') : null);
+                updateSpeechButtonUI(true);
+                let chunkIndex = 0;
+
+                const speakNextChunk = () => {
+                    if (sessionId !== currentSpeechSession) return;
+                    if (chunkIndex >= chunks.length) {
+                        finishAll();
+                        return;
+                    }
+                    try {
+                        const utterance = new SpeechSynthesisUtterance(chunks[chunkIndex]);
+                        window.__activeSpeechUtterance = utterance;
+                        activeUtterance = utterance;
+                        if (currentVoice) utterance.voice = currentVoice;
+                        utterance.rate = pacing.rate;
+                        utterance.pitch = 1.0;
+
+                        if (highlightEl && chunkIndex === 0) {
+                            utterance.onstart = () => {
+                                if (sessionId === currentSpeechSession) highlightEl.classList.add('tts-active');
+                            };
+                        }
+
+                        utterance.onend = () => {
+                            if (sessionId !== currentSpeechSession) return;
+                            chunkIndex++;
+                            if (chunkIndex < chunks.length) {
+                                speechTimeout = setTimeout(speakNextChunk, pacing.pauseMs);
+                            } else {
+                                finishAll();
+                            }
+                        };
+
+                        utterance.onerror = () => {
+                            if (sessionId !== currentSpeechSession) return;
+                            finishAll();
+                        };
+
+                        window.speechSynthesis.speak(utterance);
+                    } catch (err) {
+                        finishAll();
+                    }
+                };
+
+                speakNextChunk();
+            }, 40);
+        }
+
+        /* =====================================================================
+           3. DECOUPLED & HARDENED TONE.JS AUDIO ENGINE (Music 92 BPM OFF, SFX ON)
+           ===================================================================== */
+        const SoundManager = {
+            isMusicPlaying: false,
+            isSfxEnabled: true,
+            initialized: false,
+            bgMusic: null,
+            bgParts: [],
+            uiSynth: null,
+            fxSynth: null,
+            errorSynth: null,
+
+            async ensureAudioReady() {
+                try {
+                    if (typeof Tone === 'undefined') return false;
+                    if (Tone.context && Tone.context.state !== 'running') {
+                        await Tone.start();
+                    }
+                    if (!this.initialized) this.init();
+                    return true;
+                } catch (err) {
+                    return false;
+                }
+            },
+
+            init() {
+                if (this.initialized || typeof Tone === 'undefined') return;
+                try {
+                    this.uiSynth = new Tone.Synth({
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.008, decay: 0.07, sustain: 0, release: 0.08 }
+                    }).toDestination();
+                    this.uiSynth.volume.value = -16;
+
+                    this.fxSynth = new Tone.PolySynth(Tone.Synth, {
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.03, decay: 0.25, sustain: 0.15, release: 0.7 }
+                    }).toDestination();
+                    this.fxSynth.volume.value = -14;
+
+                    this.errorSynth = new Tone.MembraneSynth({
+                        pitchDecay: 0.04,
+                        octaves: 1.8,
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.01, decay: 0.22, sustain: 0, release: 0.16 }
+                    }).toDestination();
+                    this.errorSynth.volume.value = -14;
+
+                    this.bgMusic = new Tone.Synth({
+                        oscillator: { type: 'triangle' },
+                        envelope: { attack: 0.22, decay: 0.35, sustain: 0.2, release: 1.1 }
+                    }).toDestination();
+                    this.bgMusic.volume.value = -27;
+
+                    const phrases = [
+                        [{ time: '0:0:0', note: 'D4', dur: '4n' }, { time: '0:1:0', note: 'F#4', dur: '4n' }, { time: '0:2:0', note: 'A4', dur: '4n' }, { time: '0:3:0', note: 'B4', dur: '4n' }],
+                        [{ time: '0:0:0', note: 'G4', dur: '4n' }, { time: '0:1:0', note: 'B4', dur: '4n' }, { time: '0:2:0', note: 'A4', dur: '2n' }]
+                    ];
+
+                    this.bgParts = phrases.map(seq => {
+                        const part = new Tone.Part((time, val) => {
+                            try {
+                                this.bgMusic.triggerAttackRelease(val.note, val.dur, time);
+                            } catch (e) { /* ignore scheduling glitch */ }
+                        }, seq);
+                        part.loop = true;
+                        part.loopEnd = '1m';
+                        return part;
+                    });
+
+                    Tone.Transport.loop = true;
+                    Tone.Transport.loopEnd = '8m';
+                    this.bgParts[0].start('0m').stop('4m');
+                    this.bgParts[1].start('4m').stop('8m');
+                    Tone.Transport.bpm.value = 92; // Rule 5: Calm 92 BPM ambient pentatonic loop
+                    this.initialized = true;
+                } catch (err) {
+                    this.initialized = false;
+                }
+            },
+
+            async playClick() {
+                if (!this.isSfxEnabled) return;
+                try {
+                    const ready = await this.ensureAudioReady();
+                    if (ready && this.uiSynth) this.uiSynth.triggerAttackRelease('A5', '32n');
+                } catch (err) { /* ignore */ }
+            },
+
+            async playSuccess() {
+                if (!this.isSfxEnabled) return;
+                try {
+                    const ready = await this.ensureAudioReady();
+                    if (ready && this.fxSynth) {
+                        this.fxSynth.triggerAttackRelease(['D4', 'F#4', 'A4', 'D5'], '8n', Tone.now());
+                    }
+                } catch (err) { /* ignore */ }
+            },
+
+            async playError() {
+                if (!this.isSfxEnabled) return;
+                try {
+                    const ready = await this.ensureAudioReady();
+                    if (ready && this.errorSynth) this.errorSynth.triggerAttackRelease('C2', '8n');
+                } catch (err) { /* ignore */ }
+            },
+
+            async toggleMusic() {
+                try {
+                    const ready = await this.ensureAudioReady();
+                    if (!ready) return;
+                    const btn = document.getElementById('btn-music');
+                    if (this.isMusicPlaying) {
+                        Tone.Transport.pause();
+                        this.isMusicPlaying = false;
+                        if (btn) {
+                            btn.classList.remove('bg-teal-900', 'opacity-100');
+                            btn.classList.add('bg-teal-700', 'opacity-80');
+                            btn.title = 'Toggle Ambient Music (Off)';
+                        }
+                    } else {
+                        Tone.Transport.start();
+                        this.isMusicPlaying = true;
+                        if (btn) {
+                            btn.classList.remove('bg-teal-700', 'opacity-80');
+                            btn.classList.add('bg-teal-900', 'opacity-100');
+                            btn.title = 'Toggle Ambient Music (On · 92 BPM)';
+                        }
+                    }
+                } catch (err) { /* ignore */ }
+            },
+
+            toggleSfx() {
+                this.isSfxEnabled = !this.isSfxEnabled;
+                const btn = document.getElementById('btn-sfx');
+                if (btn) {
+                    if (this.isSfxEnabled) {
+                        btn.innerText = '🔔';
+                        btn.classList.remove('bg-slate-500', 'opacity-75');
+                        btn.classList.add('bg-emerald-800', 'hover:bg-emerald-700');
+                        btn.title = 'Toggle Interactive Sound Effects (On)';
+                    } else {
+                        btn.innerText = '🔕';
+                        btn.classList.remove('bg-emerald-800', 'hover:bg-emerald-700');
+                        btn.classList.add('bg-slate-500', 'opacity-75');
+                        btn.title = 'Toggle Interactive Sound Effects (Muted)';
+                    }
+                }
+            }
+        };
+
+        /* =====================================================================
+           4. ALL 50 SENIOR SECONDARY ECONOMICS & BUSINESS CASE BRIEFS (10 MODULES)
+              NZC Levels 6–8 · SOLO Multistructural -> Relational -> Extended Abstract
+           ===================================================================== */
+        const levelsData = [
+            {
+                id: 1,
+                title: "1. Seed: Scarcity & Exchange Foundations",
+                icon: "🌿",
+                subject: "Allocation, Elasticity & Functions of Money",
+                soloStage: "SOLO Multistructural · Achieved",
+                characterId: "svg-kereru",
+                questions: [
+                    {
+                        conceptId: 1,
+                        conceptTitle: "Scarcity & Resource Allocation",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "A regional Aotearoa council has $18 million in capital funding, rising flood-defence costs, and urgent hospital-road upgrades. Both projects cannot be funded simultaneously. What core economic problem is the council confronting?",
+                        visualHTML: "⚖️",
+                        options: [
+                            "Scarcity: finite resources cannot satisfy all competing societal wants, forcing explicit trade-offs.",
+                            "Market failure: public councils can never allocate capital as efficiently as private banks.",
+                            "Monetary inflation: spending $18 million automatically devalues the local currency."
+                        ],
+                        correctAnswer: "Scarcity: finite resources cannot satisfy all competing societal wants, forcing explicit trade-offs.",
+                        hint: "Focus on the core constraint: unlimited public priorities colliding with a fixed $18 million pool of productive resources.",
+                        successMsg: "Correct. Scarcity is the foundational economic condition—finite capital and labour force explicit allocation choices, whereas market failure and inflation describe separate mechanisms."
+                    },
+                    {
+                        conceptId: 2,
+                        conceptTitle: "Needs vs. Price-Inelastic Demand",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "After a winter storm disrupts South Island hydro generation, household electricity tariffs rise 14%, yet total residential kilowatt consumption drops only 2%. Which economic characteristic best explains this consumer response?",
+                        visualHTML: "⚡",
+                        options: [
+                            "Electricity behaves as an essential need with price-inelastic demand and few immediate substitutes.",
+                            "Households experience irrational spending habits whenever wholesale energy markets fluctuate.",
+                            "Rising electricity prices shift the entire demand curve outward because power becomes prestigious."
+                        ],
+                        correctAnswer: "Electricity behaves as an essential need with price-inelastic demand and few immediate substitutes.",
+                        hint: "Compare the 14% price hike against the tiny 2% quantity drop—what does that ratio tell you about necessity and available substitutes?",
+                        successMsg: "Precisely. Essential needs exhibit price-inelastic demand because households cannot easily substitute away from winter heating in the short run."
+                    },
+                    {
+                        conceptId: 3,
+                        conceptTitle: "Discretionary Wants & Income Sensitivity",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "When rising mortgage rates reduce disposable household income by 9% across Auckland, boutique artisan bakery sales fall 24% while staple supermarket bread volumes stay steady. How do economists classify the boutique bakery goods?",
+                        visualHTML: "🥐",
+                        options: [
+                            "Discretionary wants with high income elasticity, making demand highly sensitive to budget squeezes.",
+                            "Inferior goods whose consumption rises automatically whenever household disposable income declines.",
+                            "Public goods because households choose not to pay premium margins during tighter credit cycles."
+                        ],
+                        correctAnswer: "Discretionary wants with high income elasticity, making demand highly sensitive to budget squeezes.",
+                        hint: "Notice that sales dropped disproportionately faster (-24%) than income (-9%), unlike inferior goods which rise when income falls.",
+                        successMsg: "Well reasoned. Discretionary wants carry high positive income elasticity—households defer luxury substitutes first while preserving core staples."
+                    },
+                    {
+                        conceptId: 4,
+                        conceptTitle: "Barter Friction & Double Coincidence of Wants",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "A rural Nelson orchardist tries to swap surplus apples directly for tractor repairs, but the mechanic needs timber rather than fruit. Which structural limitation of barter stalls this transaction?",
+                        visualHTML: "🍎",
+                        options: [
+                            "The absence of a double coincidence of wants, which inflates search and transaction costs.",
+                            "Zero comparative advantage between agricultural producers and skilled mechanical trades.",
+                            "A shortage of physical storage capacity preventing perishable goods from entering regional trade."
+                        ],
+                        correctAnswer: "The absence of a double coincidence of wants, which inflates search and transaction costs.",
+                        hint: "Both parties have valuable output, yet the exchange cannot clear directly because their immediate preferences do not match.",
+                        successMsg: "Exact. Direct barter requires a double coincidence of wants—without a universally accepted medium of exchange, multi-party trade stalls under high transaction costs."
+                    },
+                    {
+                        conceptId: 5,
+                        conceptTitle: "Functions of Money & Liquidity",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "During severe hyperinflation overseas, citizens abandon local banknotes and price laptops in stable foreign currency while hoarding non-perishable fuel. Which two core functions of money has the local currency lost?",
+                        visualHTML: "💵",
+                        options: [
+                            "Store of value and unit of account, because rapid purchasing-power erosion breaks pricing benchmarks.",
+                            "Legal tender status and physical durability, because central banks stop printing paper notes.",
+                            "Factor mobility and comparative advantage, because foreign exchange eliminates domestic production."
+                        ],
+                        correctAnswer: "Store of value and unit of account, because rapid purchasing-power erosion breaks pricing benchmarks.",
+                        hint: "Look closely at the two symptoms: people stop holding the currency for future purchasing power and stop quoting prices in it.",
+                        successMsg: "Spot on. Effective money must serve as a medium of exchange, unit of account, and store of value—hyperinflation destroys the latter two simultaneously."
+                    }
+                ]
+            },
+            {
+                id: 2,
+                title: "2. Seed: Factor Markets & Value Creation",
+                icon: "🏭",
+                subject: "Derived Demand, Surplus & Perishable Capacity",
+                soloStage: "SOLO Multistructural · Achieved",
+                characterId: "svg-kekeno",
+                questions: [
+                    {
+                        conceptId: 6,
+                        conceptTitle: "Factor Markets & Derived Labour Demand",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "A Wellington software studio wins three international contracts and immediately increases starting salaries for junior developers by 12%. Why does demand for labour respond directly to product-market contracts?",
+                        visualHTML: "💻",
+                        options: [
+                            "Labour demand is derived demand: firms hire workers for the marginal revenue their output generates.",
+                            "Labour supply automatically expands whenever a firm announces export revenue growth.",
+                            "Wage increases always cause product demand to rise before contracts are signed."
+                        ],
+                        correctAnswer: "Labour demand is derived demand: firms hire workers for the marginal revenue their output generates.",
+                        hint: "Ask what comes first in the causal chain—does the studio want developers for their own sake, or to deliver the contracted software?",
+                        successMsg: "Correct. Demand in factor markets is derived from final product demand; higher expected marginal revenue product justifies bidding up wages."
+                    },
+                    {
+                        conceptId: 7,
+                        conceptTitle: "Consumer Surplus & Willingness to Pay",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "A student is willing to pay $140 for a specialist graphing calculator required for NCEA exams, but buys it online for $95. What does the $45 difference represent in microeconomics?",
+                        visualHTML: "🧮",
+                        options: [
+                            "Consumer surplus: the net welfare gain between maximum willingness to pay and market price.",
+                            "Producer profit margin earned by the online retailer after deducting shipping expenses.",
+                            "Deadweight loss caused by the retailer pricing below the student's valuation."
+                        ],
+                        correctAnswer: "Consumer surplus: the net welfare gain between maximum willingness to pay and market price.",
+                        hint: "Measure who captures the $45 gap—it belongs to the buyer who paid less than their reservation valuation, not the seller.",
+                        successMsg: "Accurate. Consumer surplus quantifies the buyer's net benefit above the market clearing price, demonstrating why voluntary exchange creates welfare."
+                    },
+                    {
+                        conceptId: 8,
+                        conceptTitle: "Producer Revenue & Marginal Pricing",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "A Dunedin coffee roaster sells 800 bags monthly at $18 each, with variable roasting and packaging costs of $7 per bag. A café offers $11 per bag for 100 surplus bags without cannibalising retail sales. Should the roaster accept?",
+                        visualHTML: "☕",
+                        options: [
+                            "Yes, because the $11 marginal revenue exceeds the $7 marginal cost, adding $400 toward fixed costs and profit.",
+                            "No, because any sale below the $18 regular retail price automatically generates an accounting loss.",
+                            "No, because selling surplus capacity violates the law of diminishing marginal utility."
+                        ],
+                        correctAnswer: "Yes, because the $11 marginal revenue exceeds the $7 marginal cost, adding $400 toward fixed costs and profit.",
+                        hint: "Separate fixed costs from incremental costs—how much extra revenue versus extra variable cost does each surplus bag generate?",
+                        successMsg: "Sound marginal analysis. Because marginal revenue ($11) exceeds marginal cost ($7) and retail demand is unaffected, the order generates $400 in positive contribution margin."
+                    },
+                    {
+                        conceptId: 9,
+                        conceptTitle: "Tangible Goods & Inventory Carrying Risk",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "A Christchurch outdoor-gear manufacturer overproduces 4,000 winter jackets before an unusually warm season. Unlike a consulting firm, why does this goods producer face acute working-capital pressure?",
+                        visualHTML: "🧥",
+                        options: [
+                            "Tangible goods tie up cash in unsold inventory that incurs storage, insurance, and markdown obsolescence risks.",
+                            "Tangible goods cannot legally be discounted below historical manufacturing cost in Aotearoa.",
+                            "Physical inventory automatically earns compounding interest while sitting in a regional warehouse."
+                        ],
+                        correctAnswer: "Tangible goods tie up cash in unsold inventory that incurs storage, insurance, and markdown obsolescence risks.",
+                        hint: "Think about what happens to cash already spent on fabric and stitching when seasonal physical stock fails to convert into sales.",
+                        successMsg: "Exactly. Tangible goods can be stored across time, creating inventory holding costs and liquidity risk when demand forecasts miss."
+                    },
+                    {
+                        conceptId: 10,
+                        conceptTitle: "Intangible Services & Perishable Capacity",
+                        soloLevel: "SOLO Multistructural · Achieved",
+                        instruction: "An Air New Zealand regional flight departs Wellington with 18 empty seats while Friday evening flights are overbooked. Which economic property of services drives airlines to use dynamic pricing?",
+                        visualHTML: "✈️",
+                        options: [
+                            "Service perishability: an unsold seat at departure disappears permanently and cannot be inventoried for Friday.",
+                            "Zero fixed operating costs, allowing airlines to operate empty aircraft without financial impact.",
+                            "Perfect price inelasticity across leisure travellers regardless of departure day or time."
+                        ],
+                        correctAnswer: "Service perishability: an unsold seat at departure disappears permanently and cannot be inventoried for Friday.",
+                        hint: "Can an airline save Tuesday's empty seats in a warehouse and sell them on Friday evening?",
+                        successMsg: "Precisely. Because intangible services are produced and consumed simultaneously, unused capacity perishes immediately—making dynamic yield management essential."
+                    }
+                ]
+            },
+            {
+                id: 3,
+                title: "3. Sprout: Price Signals, Supply & Trade-Offs",
+                icon: "📈",
+                subject: "Equilibrium, Shortages & Opportunity Cost",
+                soloStage: "SOLO Relational · Merit",
+                characterId: "svg-kiwi",
+                questions: [
+                    {
+                        conceptId: 11,
+                        conceptTitle: "Supply Shifts & Input Cost Shocks",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Global fertiliser and diesel prices jump 35% simultaneously for Canterbury arable farmers while consumer bread preferences stay unchanged. How does this shock alter the domestic wheat market equilibrium?",
+                        visualHTML: "🌾",
+                        options: [
+                            "The supply curve shifts left, raising equilibrium price and reducing equilibrium quantity traded.",
+                            "Quantity supplied increases along the existing curve because farmers seek higher total revenue.",
+                            "The demand curve shifts left immediately because input costs change consumer tastes."
+                        ],
+                        correctAnswer: "The supply curve shifts left, raising equilibrium price and reducing equilibrium quantity traded.",
+                        hint: "Distinguish a movement along the curve from a shift—higher input costs raise marginal production cost at every possible output level.",
+                        successMsg: "Well analysed. Rising input costs reduce profitability at every price, shifting supply leftward to a higher equilibrium price and lower output."
+                    },
+                    {
+                        conceptId: 12,
+                        conceptTitle: "Demand Shifts vs. Price Movements",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A major clinical study links Aotearoa Mānuka honey to faster wound recovery, causing export orders to surge even as retail prices climb 20%. Why does this NOT contradict the Law of Demand?",
+                        visualHTML: "🍯",
+                        options: [
+                            "The entire demand curve shifted right due to stronger consumer preferences, raising both price and quantity.",
+                            "The Law of Demand applies only to industrial commodities and excludes agricultural exports.",
+                            "Higher prices themselves caused consumers to perceive the honey as biologically superior."
+                        ],
+                        correctAnswer: "The entire demand curve shifted right due to stronger consumer preferences, raising both price and quantity.",
+                        hint: "Remember the ceteris paribus condition—the Law of Demand holds non-price determinants constant, whereas clinical evidence changes preferences.",
+                        successMsg: "Correct. The Law of Demand holds other factors constant; a non-price preference shock shifts the entire demand curve rightward, moving up the supply curve."
+                    },
+                    {
+                        conceptId: 13,
+                        conceptTitle: "Binding Price Ceilings & Market Shortages",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "To improve urban housing affordability, a city enforces a binding rent cap 25% below market equilibrium without expanding housing supply. What medium-term outcome does economic theory predict?",
+                        visualHTML: "🏘️",
+                        options: [
+                            "A persistent shortage: quantity demanded exceeds quantity supplied, incentivising lower maintenance and non-price rationing.",
+                            "Immediate equilibrium restoration as landlords construct more apartments to compensate for lower rents.",
+                            "A housing surplus because lower rents encourage tenants to vacate inner-city properties."
+                        ],
+                        correctAnswer: "A persistent shortage: quantity demanded exceeds quantity supplied, incentivising lower maintenance and non-price rationing.",
+                        hint: "Trace both sides of the market when price is artificially held below equilibrium: what happens to tenant applications versus developer incentives?",
+                        successMsg: "Sharp relational analysis. Binding price ceilings suppress the signalling and incentive functions of price, widening shortages and reducing housing quality unless paired with supply expansion."
+                    },
+                    {
+                        conceptId: 14,
+                        conceptTitle: "Paradox of Value & Marginal Utility",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Clean municipal water is essential for human survival yet costs fractions of a cent per litre, whereas cut diamonds have no survival value yet sell for thousands. How does marginalism resolve this paradox?",
+                        visualHTML: "💎",
+                        options: [
+                            "Market prices reflect marginal utility of the next unit given relative scarcity, not total utility of the whole good.",
+                            "Consumers consistently miscalculate survival priorities because luxury advertising distorts rational choice.",
+                            "Water is cheaper solely because municipal councils subsidise every litre below extraction cost."
+                        ],
+                        correctAnswer: "Market prices reflect marginal utility of the next unit given relative scarcity, not total utility of the whole good.",
+                        hint: "Compare the value of all water on Earth (total utility) against the value of one extra glass from a kitchen tap (marginal utility).",
+                        successMsg: "Exact. Water has immense total utility but low marginal utility where abundant; scarce diamonds command high marginal utility and therefore a high market price."
+                    },
+                    {
+                        conceptId: 15,
+                        conceptTitle: "Opportunity Cost & Explicit vs. Implicit Trade-Offs",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A Year 13 graduate turns down a $52,000 full-time apprenticeship to study commerce full-time, paying $8,500 in tuition and textbooks while living at home. What is their true first-year economic opportunity cost?",
+                        visualHTML: "🎓",
+                        options: [
+                            "$60,500: the $8,500 explicit study outlay plus the $52,000 forgone apprenticeship income.",
+                            "$8,500: only direct out-of-pocket university fees count as true economic costs.",
+                            "$43,500: the apprenticeship wage minus university tuition fees."
+                        ],
+                        correctAnswer: "$60,500: the $8,500 explicit study outlay plus the $52,000 forgone apprenticeship income.",
+                        hint: "Economic cost includes both explicit cash payments and the implicit value of the next-best forgone alternative.",
+                        successMsg: "Spot on. True opportunity cost sums explicit expenses ($8,500) and implicit forgone earnings ($52,000)—a critical distinction when evaluating long-term human-capital ROI."
+                    }
+                ]
+            },
+            {
+                id: 4,
+                title: "4. Sprout: Capital, Banking & Enterprise Risk",
+                icon: "🏦",
+                subject: "Intertemporal Choice, Finance & Firms",
+                soloStage: "SOLO Relational · Merit",
+                characterId: "svg-piwakawaka",
+                questions: [
+                    {
+                        conceptId: 16,
+                        conceptTitle: "Intertemporal Choice & Compounding",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "An 18-year-old invests $2,000 annually into a diversified KiwiSaver growth fund earning 7% average return, while a peer starts at age 28 investing $4,000 annually. Why can the earlier saver still accumulate more by retirement?",
+                        visualHTML: "🌱",
+                        options: [
+                            "Compounding grows returns exponentially on prior returns, making time in the market a powerful multiplier.",
+                            "KiwiSaver funds legally pay higher annual percentage interest rates to younger contributors.",
+                            "Starting earlier eliminates market volatility and guarantees positive returns every calendar year."
+                        ],
+                        correctAnswer: "Compounding grows returns exponentially on prior returns, making time in the market a powerful multiplier.",
+                        hint: "Compare linear contributions against exponential growth—what earns returns during the extra ten years?",
+                        successMsg: "Correct. Intertemporal saving harnesses exponential compounding; earlier contributions generate returns upon returns for an extra decade, outpacing larger late starts."
+                    },
+                    {
+                        conceptId: 17,
+                        conceptTitle: "Marginal Propensity to Consume & Leakages",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "During an economic slowdown, the government issues a $500 tax rebate. Household A spends $450 locally, while Household B puts $450 into offshore savings. Why does Household A create a stronger domestic multiplier?",
+                        visualHTML: "🔄",
+                        options: [
+                            "Higher marginal propensity to consume recirculates income through local firms, whereas offshore saving acts as a leakage.",
+                            "Local retail spending immediately increases the Reserve Bank's foreign currency reserves.",
+                            "Saving money domestically or offshore always reduces long-term productive capacity in every cycle."
+                        ],
+                        correctAnswer: "Higher marginal propensity to consume recirculates income through local firms, whereas offshore saving acts as a leakage.",
+                        hint: "Trace the circular flow of income: one person's domestic spending becomes another person's income, whereas withdrawals exit the domestic loop.",
+                        successMsg: "Well reasoned. In the circular flow model, a higher domestic marginal propensity to consume amplifies the fiscal multiplier, while savings and imports act as leakages."
+                    },
+                    {
+                        conceptId: 18,
+                        conceptTitle: "Financial Intermediation & Maturity Transformation",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Commercial banks hold on-call household deposits that can be withdrawn anytime, yet lend those funds out as 25-year mortgages to homebuyers. What vital function and risk does this structure create?",
+                        visualHTML: "🏦",
+                        options: [
+                            "Financial intermediation channels short-term savings into long-term investment, creating liquidity-mismatch risk if withdrawals surge.",
+                            "Banks simply store physical banknotes in vaults equal to 100% of every outstanding mortgage.",
+                            "Long-term lending eliminates default risk because property values can never decline in Aotearoa."
+                        ],
+                        correctAnswer: "Financial intermediation channels short-term savings into long-term investment, creating liquidity-mismatch risk if withdrawals surge.",
+                        hint: "Compare the time horizon of a bank's liabilities (instant deposits) against its assets (25-year mortgages).",
+                        successMsg: "Exact. Maturity transformation unlocks productive long-term capital, but requires prudential capital buffers and central-bank oversight to prevent bank runs."
+                    },
+                    {
+                        conceptId: 19,
+                        conceptTitle: "Company Structure & Limited Liability",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Two marine engineers launch a clean-tech boatbuilding firm requiring $400,000 in equipment debt. Why do they incorporate as a Limited Liability Company rather than operating as an unincorporated partnership?",
+                        visualHTML: "🏢",
+                        options: [
+                            "Incorporation creates a separate legal entity, capping shareholders' personal loss to their invested equity unless personal guarantees apply.",
+                            "Companies are exempt from paying Goods and Services Tax (GST) and corporate income tax for five years.",
+                            "Limited liability prevents banks from ever seizing business machinery if the company defaults."
+                        ],
+                        correctAnswer: "Incorporation creates a separate legal entity, capping shareholders' personal loss to their invested equity unless personal guarantees apply.",
+                        hint: "Focus on legal separation between the founders' personal assets (like family homes) and the firm's commercial liabilities.",
+                        successMsg: "Precisely. Separate legal personality and limited liability lower personal ruin risk, enabling capital formation—though lenders may still request specific guarantees from startups."
+                    },
+                    {
+                        conceptId: 20,
+                        conceptTitle: "Entrepreneurial Risk & Creative Destruction",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A Waikato agri-tech startup introduces solar-powered autonomous pasture sensors that cut irrigation waste 30%, displacing older manual-gauge suppliers. How did economist Joseph Schumpeter characterise this disruption?",
+                        visualHTML: "💡",
+                        options: [
+                            "Creative destruction: entrepreneurial innovation reallocates resources from legacy models toward higher-productivity solutions.",
+                            "Predatory monopoly pricing designed to reduce total agricultural output across the region.",
+                            "Static efficiency: maintaining identical production technologies to protect existing jobs indefinitely."
+                        ],
+                        correctAnswer: "Creative destruction: entrepreneurial innovation reallocates resources from legacy models toward higher-productivity solutions.",
+                        hint: "Notice the dual effect: legacy suppliers contract while overall agricultural productivity and water efficiency jump.",
+                        successMsg: "Spot on. Schumpeter's creative destruction explains how entrepreneurial risk drives long-run productivity growth even while imposing adjustment costs on incumbent firms."
+                    }
+                ]
+            },
+            {
+                id: 5,
+                title: "5. Sprout: Governance, Productivity & Profit",
+                icon: "🧭",
+                subject: "Management, Labour & Economic Profit",
+                soloStage: "SOLO Relational · Merit",
+                characterId: "svg-kea",
+                questions: [
+                    {
+                        conceptId: 21,
+                        conceptTitle: "Principal-Agent Alignment in Governance",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A publicly listed retailer ties its CEO's bonus solely to this quarter's revenue. The CEO slashes staff training and offers steep discounts, hurting next year's margins. Which governance failure occurred?",
+                        visualHTML: "🧭",
+                        options: [
+                            "The principal-agent problem: poorly designed incentives aligned management toward short-term metrics over long-term shareholder value.",
+                            "Diseconomies of scale: the firm became too large to calculate quarterly accounting profit accurately.",
+                            "Consumer sovereignty: shoppers forced the CEO to eliminate staff training programmes."
+                        ],
+                        correctAnswer: "The principal-agent problem: poorly designed incentives aligned management toward short-term metrics over long-term shareholder value.",
+                        hint: "Look at the divergence between the owners' long-term wealth (principals) and the executive's bonus formula (agent).",
+                        successMsg: "Accurate. When ownership and control separate, misaligned KPIs trigger the principal-agent problem—boards mitigate this using multi-year, balanced governance incentives."
+                    },
+                    {
+                        conceptId: 22,
+                        conceptTitle: "Labour Productivity & Human Capital",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Two timber mills employ 40 workers each. Mill B invests in CNC automation and upskilling, raising output per worker-hour 28% and lifting wages 15% without raising timber prices. Why did unit costs still fall?",
+                        visualHTML: "⚙️",
+                        options: [
+                            "Productivity growth outpaced wage growth, lowering labour cost per unit produced while expanding margins.",
+                            "Higher wages automatically reduce fixed machinery depreciation on the balance sheet.",
+                            "Automation eliminates the need for quality control, cutting raw timber input costs to zero."
+                        ],
+                        correctAnswer: "Productivity growth outpaced wage growth, lowering labour cost per unit produced while expanding margins.",
+                        hint: "Compare the percentage rise in output per hour (+28%) against the percentage rise in wages (+15%).",
+                        successMsg: "Strong analytical reasoning. Sustainable real wage growth flows from labour productivity gains—when output per hour rises faster than wages, unit labour costs fall."
+                    },
+                    {
+                        conceptId: 23,
+                        conceptTitle: "Real vs. Nominal Wages",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "An apprentice receives a 3.5% nominal hourly pay rise in a year when Aotearoa Consumer Price Index (CPI) inflation averages 5.8%. What happened to the apprentice's real purchasing power?",
+                        visualHTML: "📉",
+                        options: [
+                            "Real wages fell by roughly 2.3%, meaning their income buys fewer goods and services than the prior year.",
+                            "Real wages rose by 3.5% because nominal dollars deposited into their bank account increased.",
+                            "Real wages remained unchanged because CPI only measures wholesale export prices."
+                        ],
+                        correctAnswer: "Real wages fell by roughly 2.3%, meaning their income buys fewer goods and services than the prior year.",
+                        hint: "Distinguish the dollar figure on a payslip (nominal) from what those dollars can actually purchase after inflation (real).",
+                        successMsg: "Correct. Real wage change equals nominal wage growth minus inflation—ignoring inflation creates money illusion and misstates actual living standards."
+                    },
+                    {
+                        conceptId: 24,
+                        conceptTitle: "Customer Lifetime Value & Retention",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A SaaS startup spends $180 to acquire each customer who pays $35 monthly with an 80% gross margin, but 25% of subscribers cancel after month two due to poor onboarding. What threatens the business model?",
+                        visualHTML: "👥",
+                        options: [
+                            "High early churn pushes Customer Lifetime Value (CLV) below customer acquisition cost, burning cash on every new sign-up.",
+                            "An 80% gross margin is too low for any digital business to reach operational break-even.",
+                            "Spending money on customer acquisition always violates sound financial management."
+                        ],
+                        correctAnswer: "High early churn pushes Customer Lifetime Value (CLV) below customer acquisition cost, burning cash on every new sign-up.",
+                        hint: "Calculate the gross margin earned in two months ($35 × 0.80 × 2 = $56) and compare it to the $180 acquisition outlay.",
+                        successMsg: "Sharp unit economics. Acquiring customers at $180 who generate only $56 before churning destroys capital—fixing onboarding retention raises CLV far more effectively than more ad spend."
+                    },
+                    {
+                        conceptId: 25,
+                        conceptTitle: "Accounting Profit vs. Economic Profit",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A florist leaves a $75,000 salaried job and invests $100,000 of savings (which previously earned 5% interest) into her own shop. Year-one accounting profit is $68,000. What is her economic profit?",
+                        visualHTML: "💐",
+                        options: [
+                            "An economic loss of $12,000, because accounting profit falls short of her $80,000 in implicit opportunity costs.",
+                            "A positive economic profit of $68,000, because all explicit supplier and rent bills were paid.",
+                            "A positive economic profit of $63,000, deducting only the $5,000 forgone bank interest."
+                        ],
+                        correctAnswer: "An economic loss of $12,000, because accounting profit falls short of her $80,000 in implicit opportunity costs.",
+                        hint: "Sum both implicit costs: the $75,000 forgone salary AND the $5,000 forgone interest on her $100,000 savings, then compare to $68,000.",
+                        successMsg: "Exact. Economic profit deducts implicit opportunity costs ($75,000 + $5,000 = $80,000) from accounting profit ($68,000), revealing a -$12,000 first-year economic return."
+                    }
+                ]
+            },
+            {
+                id: 6,
+                title: "6. Sprout: Pricing, Quality & Brand Integrity",
+                icon: "⚖️",
+                subject: "Break-Even, Information & Ethics",
+                soloStage: "SOLO Relational · Merit",
+                characterId: "svg-whio",
+                questions: [
+                    {
+                        conceptId: 26,
+                        conceptTitle: "Short-Run Shut-Down Rule & Sunk Costs",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A Queenstown ski-rental shop signed a non-refundable $12,000 monthly lease. During a low-snow month, opening earns $9,000 revenue against $6,500 in variable staff and waxing costs. Should it stay open or close?",
+                        visualHTML: "🎿",
+                        options: [
+                            "Stay open in the short run: revenue covers variable costs and contributes $2,500 to reduce the unavoidable lease loss.",
+                            "Close immediately because total revenue ($9,000) is lower than total costs ($18,500).",
+                            "Raise rental prices 100% regardless of competitor rates to recover the sunk lease cost."
+                        ],
+                        correctAnswer: "Stay open in the short run: revenue covers variable costs and contributes $2,500 to reduce the unavoidable lease loss.",
+                        hint: "Compare the two losses: closing loses the full $12,000 sunk lease; opening loses $12,000 + $6,500 - $9,000 = $9,500.",
+                        successMsg: "Masterful application of the shut-down rule. Because price exceeds average variable cost, operating shrinks the short-run loss from $12,000 to $9,500."
+                    },
+                    {
+                        conceptId: 27,
+                        conceptTitle: "Advertising, Signalling & Product Differentiation",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A new Marlborough olive-oil brand invests heavily in traceability QR codes and independent lab certifications rather than generic billboard slogans. How does this strategy overcome asymmetric information?",
+                        visualHTML: "🫒",
+                        options: [
+                            "Verifiable quality signals reduce buyer uncertainty, allowing differentiation and stronger pricing power.",
+                            "Independent testing shifts the brand into perfect competition where every bottle sells at an identical price.",
+                            "Traceability removes all marketing expenses because certified products never need distribution."
+                        ],
+                        correctAnswer: "Verifiable quality signals reduce buyer uncertainty, allowing differentiation and stronger pricing power.",
+                        hint: "When buyers cannot taste purity through a sealed bottle, what bridges the information gap between producer and consumer?",
+                        successMsg: "Correct. Credible signalling solves asymmetric information in experience goods, shifting competition away from pure price discounting toward verified differentiation."
+                    },
+                    {
+                        conceptId: 28,
+                        conceptTitle: "Quality Assurance & Total Cost of Ownership",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A hospital procurement team rejects a surgical monitor priced 18% cheaper after modelling calibration downtime, replacement parts, and warranty exclusions over five years. Which decision metric guided them?",
+                        visualHTML: "🩺",
+                        options: [
+                            "Total Cost of Ownership (TCO): low upfront price can mask high lifecycle failure and maintenance costs.",
+                            "Short-term cash-flow minimisation, prioritising the lowest invoice on day one.",
+                            "Sunk-cost fallacy: paying more simply because the hospital already owns older monitors."
+                        ],
+                        correctAnswer: "Total Cost of Ownership (TCO): low upfront price can mask high lifecycle failure and maintenance costs.",
+                        hint: "Notice the five-year lens combining purchase price with downtime, parts, and reliability risk.",
+                        successMsg: "Well evaluated. Total Cost of Ownership integrates upfront price with reliability and operational risk—showing why engineering quality often lowers true lifecycle cost."
+                    },
+                    {
+                        conceptId: 29,
+                        conceptTitle: "Fair Trading, Market Power & Pricing Ethics",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Two rival regional concrete suppliers secretly agree to hold prices 15% above competitive levels ahead of a major infrastructure tender. Under Aotearoa's Commerce Act, what violation is occurring?",
+                        visualHTML: "⚖️",
+                        options: [
+                            "Cartel price-fixing: illegal collusion that restricts competition, inflates public costs, and transfers surplus from buyers.",
+                            "Legitimate price matching: competitors setting identical prices is always legal regardless of secret agreements.",
+                            "Natural monopoly efficiency: coordinating prices eliminates wasteful duplication of concrete mixers."
+                        ],
+                        correctAnswer: "Cartel price-fixing: illegal collusion that restricts competition, inflates public costs, and transfers surplus from buyers.",
+                        hint: "Parallel pricing in competitive markets can happen naturally, but what crosses the legal and economic line here?",
+                        successMsg: "Precisely. Cartel collusion destroys allocative efficiency and is a criminal offence under New Zealand's Commerce Act enforced by the Commerce Commission."
+                    },
+                    {
+                        conceptId: 30,
+                        conceptTitle: "Institutional Trust & Reputational Capital",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "An outdoor apparel brand discovers a waterproofing defect in 5,000 jackets before winter. Proactively recalling and replacing them costs $420,000 today, whereas hiding the flaw risks viral exposure. Why is proactive recall economically rational?",
+                        visualHTML: "🤝",
+                        options: [
+                            "Protecting reputational capital preserves repeat purchases and brand equity worth far more than the short-term recall cost.",
+                            "Recalls are tax-exempt windfalls that immediately increase current-quarter net profit.",
+                            "Consumers rarely notice minor product defects once seasonal marketing campaigns conclude."
+                        ],
+                        correctAnswer: "Protecting reputational capital preserves repeat purchases and brand equity worth far more than the short-term recall cost.",
+                        hint: "Weigh a contained $420,000 one-off cost against permanent erosion of customer trust and future lifetime sales.",
+                        successMsg: "Sound strategic judgement. Brand trust is an intangible asset built over years and lost overnight—transparent accountability protects long-run enterprise value."
+                    }
+                ]
+            },
+            {
+                id: 7,
+                title: "7. Stem: Markets, Trade & Global Chains",
+                icon: "🚢",
+                subject: "Comparative Advantage, FX & Supply Chains",
+                soloStage: "SOLO Relational · Merit",
+                characterId: "svg-tui",
+                questions: [
+                    {
+                        conceptId: 31,
+                        conceptTitle: "Market Structures & Barriers to Entry",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "New Zealand's domestic grocery and banking sectors feature a small number of large firms with high distribution-network and regulatory setup costs. Which market structure and strategic behaviour best fit this profile?",
+                        visualHTML: "🏪",
+                        options: [
+                            "Oligopoly: high barriers to entry create mutual interdependence, strategic pricing, and strong non-price rivalry.",
+                            "Perfect competition: firms are price takers selling homogeneous products with free entry and exit.",
+                            "Pure monopoly: a single state-owned enterprise controls 100% of consumer retail sales."
+                        ],
+                        correctAnswer: "Oligopoly: high barriers to entry create mutual interdependence, strategic pricing, and strong non-price rivalry.",
+                        hint: "Count the defining traits: a few dominant players, steep capital or regulatory entry barriers, and strategic reaction to rivals.",
+                        successMsg: "Exact. Oligopolies exhibit high concentration and interdependence—prompting regulators like the Commerce Commission to monitor entry barriers and competitive intensity."
+                    },
+                    {
+                        conceptId: 32,
+                        conceptTitle: "Comparative Advantage & Specialisation",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Even if a large economy can manufacture both solar panels and dairy powder using fewer labour hours than Aotearoa, why do both countries still gain from bilateral trade?",
+                        visualHTML: "🌍",
+                        options: [
+                            "Comparative advantage: each nation specialises where its relative opportunity cost is lowest, expanding total combined output.",
+                            "Absolute advantage: trade only benefits nations that hold the lowest unit cost in every single industry.",
+                            "Zero-sum mercantilism: one country can gain from trade only if its partner suffers a trade deficit."
+                        ],
+                        correctAnswer: "Comparative advantage: each nation specialises where its relative opportunity cost is lowest, expanding total combined output.",
+                        hint: "David Ricardo's breakthrough rests on relative opportunity cost rather than absolute labour efficiency.",
+                        successMsg: "Core trade theory mastered. Specialising by lowest opportunity cost allows both economies to consume beyond their domestic production possibilities frontier."
+                    },
+                    {
+                        conceptId: 33,
+                        conceptTitle: "Export Exposure & Exchange Rate Appreciation",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A Bay of Plenty kiwifruit exporter prices contracts in US dollars. Over six months, the New Zealand Dollar (NZD) appreciates 10% against the USD while orchard costs stay fixed in NZD. What is the direct impact?",
+                        visualHTML: "🥝",
+                        options: [
+                            "NZD export receipts shrink when USD earnings are converted home, squeezing orchardist profit margins.",
+                            "NZD export receipts automatically rise 10% because a stronger currency signals stronger fruit demand.",
+                            "Exchange rate movements affect only importers and leave USD-denominated exporters untouched."
+                        ],
+                        correctAnswer: "NZD export receipts shrink when USD earnings are converted home, squeezing orchardist profit margins.",
+                        hint: "If US$1.00 previously converted to NZ$1.65 and now converts to NZ$1.50, do local dollar earnings rise or fall?",
+                        successMsg: "Accurate. A stronger NZD reduces the local-currency value of foreign receipts and makes New Zealand exports pricier overseas—which is why exporters often use currency hedging."
+                    },
+                    {
+                        conceptId: 34,
+                        conceptTitle: "Import Dependency & Terms of Trade",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Aotearoa imports refined fuels, electronics, and medical equipment while exporting primary food and tourism. If global dairy prices rise 12% while imported oil prices fall 8%, how does New Zealand's Terms of Trade move?",
+                        visualHTML: "🚢",
+                        options: [
+                            "Terms of Trade improve, meaning a given volume of New Zealand exports now purchases a larger volume of imports.",
+                            "Terms of Trade deteriorate because lower oil prices reduce global shipping revenue.",
+                            "Terms of Trade remain static unless export and import physical tonnages are identical."
+                        ],
+                        correctAnswer: "Terms of Trade improve, meaning a given volume of New Zealand exports now purchases a larger volume of imports.",
+                        hint: "Recall the ratio: Terms of Trade = (Export Price Index ÷ Import Price Index) × 100.",
+                        successMsg: "Well calculated. Higher export prices relative to import prices raise the Terms of Trade, boosting national purchasing power and real income."
+                    },
+                    {
+                        conceptId: 35,
+                        conceptTitle: "Supply Chains: Just-in-Time vs. Resilience",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "An Auckland electronics assembler relies on a single overseas microchip supplier with two days of buffer stock to minimise warehousing costs. When port congestion delays ships by three weeks, production halts. What trade-off failed?",
+                        visualHTML: "📦",
+                        options: [
+                            "Over-optimising Just-in-Time (JIT) efficiency left zero resilience against single-point supply chain shocks.",
+                            "Holding two days of stock violated comparative advantage in international maritime transport.",
+                            "Port congestion proves domestic factories should never import specialised industrial components."
+                        ],
+                        correctAnswer: "Over-optimising Just-in-Time (JIT) efficiency left zero resilience against single-point supply chain shocks.",
+                        hint: "Weigh lean inventory cost savings during calm markets against catastrophic stop-production losses during disruption.",
+                        successMsg: "Insightful systems thinking. Lean JIT cuts holding costs in stable times, but resilient supply chains balance efficiency with multi-sourcing and strategic safety stock."
+                    }
+                ]
+            },
+            {
+                id: 8,
+                title: "8. Stem: Innovation, Fintech & Monetary Policy",
+                icon: "💳",
+                subject: "Competition, Debt & Interest Transmission",
+                soloStage: "SOLO Relational · Merit",
+                characterId: "svg-ruru",
+                questions: [
+                    {
+                        conceptId: 36,
+                        conceptTitle: "Non-Price Competition & Contestable Markets",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "Two rival broadband providers match each other's $89 monthly fibre plan within hours, so neither wins sustained share via price cuts. Why do they shift toward bundle perks, local support, and router upgrades?",
+                        visualHTML: "📡",
+                        options: [
+                            "In oligopolies, price cuts trigger rapid retaliation that erodes industry margins, making non-price differentiation harder to copy immediately.",
+                            "Telecommunications law prohibits broadband firms from changing monthly subscription rates.",
+                            "Router upgrades eliminate fixed fibre-network infrastructure costs across Aotearoa."
+                        ],
+                        correctAnswer: "In oligopolies, price cuts trigger rapid retaliation that erodes industry margins, making non-price differentiation harder to copy immediately.",
+                        hint: "Think through game theory: if Rival B instantly copies any price cut, what happens to both firms' revenues?",
+                        successMsg: "Strong strategic insight. Because price wars are easily matched and margin-destructive, interdependent firms rely on service quality and brand differentiation."
+                    },
+                    {
+                        conceptId: 37,
+                        conceptTitle: "Disruptive Innovation & First-Mover Trade-Offs",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A startup spends $3 million educating consumers on a brand-new electric ferry system, only for a fast-follower rival to launch an improved model two years later at half the R&D cost. What strategic dynamic occurred?",
+                        visualHTML: "⚡",
+                        options: [
+                            "Second-mover advantage: the follower avoided early market-education and prototype-error costs while improving on proven demand.",
+                            "Absolute market failure: first movers can never protect intellectual property or brand loyalty.",
+                            "Predatory dumping: launching a cheaper product later is automatically illegal under trade law."
+                        ],
+                        correctAnswer: "Second-mover advantage: the follower avoided early market-education and prototype-error costs while improving on proven demand.",
+                        hint: "Weigh the pioneering costs borne by the first mover against the information and cost advantages inherited by the fast follower.",
+                        successMsg: "Nuanced analysis. First-mover advantages (brand lock-in, patents) must be balanced against second-mover free-riding on market education and technology iteration."
+                    },
+                    {
+                        conceptId: 38,
+                        conceptTitle: "Digital Payment Rails & Merchant Interchange Fees",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A small Wellington café accepts contactless tap-and-pay cards and notices merchant service fees averaging 1.8% of turnover, eroding its 6% net margin. Why do retailers evaluate payment-rail costs carefully?",
+                        visualHTML: "💳",
+                        options: [
+                            "Interchange and scheme fees act as a variable transaction tax that compresses net profitability on high-volume, thin-margin sales.",
+                            "Contactless payments take 30 days to clear, causing permanent accounting losses on every coffee.",
+                            "Cash handling carries zero security, banking, or staff-counting costs for retail businesses."
+                        ],
+                        correctAnswer: "Interchange and scheme fees act as a variable transaction tax that compresses net profitability on high-volume, thin-margin sales.",
+                        hint: "Compare a 1.8% fee on total revenue against a 6% net profit margin—that fee absorbs nearly a third of net profit.",
+                        successMsg: "Sharp margin awareness. Digital rails boost checkout speed and convenience, yet interchange fees materially compress thin retail margins unless priced or managed via open-banking alternatives."
+                    },
+                    {
+                        conceptId: 39,
+                        conceptTitle: "Debt Financing, Financial Leverage & Solvency",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "A logistics firm finances 80% of a new truck fleet using floating-rate bank debt rather than equity. When freight volumes dip 15% and interest rates climb 2.5%, why does equity value swing dramatically?",
+                        visualHTML: "🚛",
+                        options: [
+                            "High financial leverage magnifies downside risk because mandatory debt interest must be paid even when operating earnings fall.",
+                            "Floating-rate bank loans automatically convert into rent-free leases whenever freight demand drops.",
+                            "Debt financing always yields lower return on equity than 100% equity funding during economic booms."
+                        ],
+                        correctAnswer: "High financial leverage magnifies downside risk because mandatory debt interest must be paid even when operating earnings fall.",
+                        hint: "Unlike dividends to shareholders, can a firm pause mandatory bank interest payments during a revenue downturn?",
+                        successMsg: "Exact. Leverage is a double-edged sword—it amplifies shareholder returns in expansions but sharply escalates insolvency risk when revenues fall and floating rates rise."
+                    },
+                    {
+                        conceptId: 40,
+                        conceptTitle: "Official Cash Rate (OCR) & Monetary Transmission",
+                        soloLevel: "SOLO Relational · Merit",
+                        instruction: "With annual inflation running at 6.2%—well above the Reserve Bank of New Zealand's 1–3% target band—the Reserve Bank raises the Official Cash Rate (OCR). How does this cool inflation?",
+                        visualHTML: "🏛️",
+                        options: [
+                            "Higher wholesale rates lift mortgage and business borrowing costs, dampening aggregate consumption and investment demand.",
+                            "Higher interest rates immediately force supermarkets to lower food prices by government decree.",
+                            "Raising the OCR increases household disposable income by expanding credit card borrowing limits."
+                        ],
+                        correctAnswer: "Higher wholesale rates lift mortgage and business borrowing costs, dampening aggregate consumption and investment demand.",
+                        hint: "Trace the monetary transmission mechanism from the OCR to commercial bank rates, household mortgages, and aggregate demand.",
+                        successMsg: "Clear macroeconomic transmission. Lifting the OCR increases the cost of borrowing and reward for saving, cooling aggregate demand and anchoring inflation expectations—with a time lag."
+                    }
+                ]
+            },
+            {
+                id: 9,
+                title: "9. Bloom: Fiscal Policy, Externalities & Kaitiakitanga",
+                icon: "🌿",
+                subject: "Cash Flow, Public Goods & Sustainability",
+                soloStage: "SOLO Extended Abstract · Excellence",
+                characterId: "svg-takahe",
+                questions: [
+                    {
+                        conceptId: 41,
+                        conceptTitle: "Cash-Flow Budgeting vs. Accrual Profitability",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "A fast-growing Tauranga construction firm books $1.2 million in profitable contracts this quarter, yet faces insolvency because clients pay on 90-day invoices while subcontractors require weekly wages. What caused this crisis?",
+                        visualHTML: "📋",
+                        options: [
+                            "A working-capital liquidity mismatch: paper accrual profit cannot pay immediate cash obligations when receivables lag payables.",
+                            "Over-pricing contracts: charging higher margins always causes construction companies to run out of cash.",
+                            "Solvency is guaranteed whenever quarterly income-statement profit exceeds $1 million."
+                        ],
+                        correctAnswer: "A working-capital liquidity mismatch: paper accrual profit cannot pay immediate cash obligations when receivables lag payables.",
+                        hint: "Separate when revenue is recorded on an income statement from when cash actually enters the bank account.",
+                        successMsg: "Excellence-level financial insight. Profitable firms fail routinely from cash-flow timing gaps—rigorous cash-flow budgeting, milestone billing, and credit facilities bridge the working-capital cycle."
+                    },
+                    {
+                        conceptId: 42,
+                        conceptTitle: "Taxation, Public Goods & the Free-Rider Problem",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "Coastal lighthouses, biosecurity border protection, and national defence protect everyone simultaneously, and non-payers cannot practically be excluded. Why do private markets under-provide these services without taxation?",
+                        visualHTML: "🚨",
+                        options: [
+                            "They are non-excludable and non-rival public goods, creating a free-rider incentive that prevents profitable private fee collection.",
+                            "Private engineering firms lack the technical expertise to build biosecurity scanners or coastal infrastructure.",
+                            "Citizens place zero economic value on border biosecurity compared with consumer entertainment."
+                        ],
+                        correctAnswer: "They are non-excludable and non-rival public goods, creating a free-rider incentive that prevents profitable private fee collection.",
+                        hint: "Ask what happens if a private firm tries to charge voluntary subscriptions for border biosecurity when non-payers remain protected anyway.",
+                        successMsg: "Rigorous public-economics synthesis. Non-excludability triggers free-riding and market failure; collective taxation resolves this so essential public goods are reliably funded."
+                    },
+                    {
+                        conceptId: 43,
+                        conceptTitle: "Strategic CSR vs. Greenwashing Risk",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "A beverage conglomerate spends $2 million advertising a \"carbon-neutral\" campaign while its Scope 3 plastic packaging emissions rise 14% and it buys low-integrity offsets. How should an analyst evaluate this strategy?",
+                        visualHTML: "🔍",
+                        options: [
+                            "It represents greenwashing—exposing the firm to Commerce Commission misleading-claim penalties, investor scrutiny, and severe brand backlash.",
+                            "It represents optimal corporate social responsibility because marketing budgets create higher stakeholder value than operational cuts.",
+                            "Scope 3 supply-chain emissions are excluded from consumer trust evaluations once offsets are purchased."
+                        ],
+                        correctAnswer: "It represents greenwashing—exposing the firm to Commerce Commission misleading-claim penalties, investor scrutiny, and severe brand backlash.",
+                        hint: "Contrast genuine operational decarbonisation against unsubstantiated environmental marketing claims.",
+                        successMsg: "Critical evaluation. Authentic Corporate Social Responsibility integrates measurable operational change; greenwashing creates legal liability under Fair Trading rules and destroys institutional credibility."
+                    },
+                    {
+                        conceptId: 44,
+                        conceptTitle: "Negative Externalities, ETS & Kaitiakitanga",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "An industrial plant discharges untreated nitrates into a shared catchment, lowering its private production costs while damaging downstream fisheries and mahinga kai. How does an Emissions Trading Scheme (ETS) or pollution levy correct this?",
+                        visualHTML: "🌊",
+                        options: [
+                            "It internalises the negative externality into the firm's marginal private cost, aligning profit incentives with kaitiakitanga and socially optimal output.",
+                            "It eliminates all industrial production by banning private manufacturing near freshwater rivers.",
+                            "It shifts clean-up costs entirely onto downstream communities so factories remain globally competitive."
+                        ],
+                        correctAnswer: "It internalises the negative externality into the firm's marginal private cost, aligning profit incentives with kaitiakitanga and socially optimal output.",
+                        hint: "Compare marginal private cost with marginal social cost—what happens when the polluter must pay for external ecological damage?",
+                        successMsg: "High-level synthesis. Pricing environmental externalities closes the gap between private and social cost, rewarding cleaner technology and honouring kaitiakitanga for Papatūānuku."
+                    },
+                    {
+                        conceptId: 45,
+                        conceptTitle: "Triple Bottom Line & Intergenerational Value",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "An iwi-owned forestry and horticulture pākihi operates on a 100-year intergenerational horizon, balancing commercial profit with native-bush restoration and whānau employment. How does this expand classical shareholder-primacy theory?",
+                        visualHTML: "🌳",
+                        options: [
+                            "It embeds a multi-capital / Triple Bottom Line model—treating ecological and social capital as core foundations of resilient long-term economic value.",
+                            "It abandons financial discipline completely, since social and environmental objectives are incompatible with positive returns.",
+                            "It maximises short-term quarterly dividends by liquidating slow-growing native timber assets immediately."
+                        ],
+                        correctAnswer: "It embeds a multi-capital / Triple Bottom Line model—treating ecological and social capital as core foundations of resilient long-term economic value.",
+                        hint: "Evaluate how a 100-year horizon changes the relationship between environmental health, community resilience, and financial durability.",
+                        successMsg: "Outstanding systemic framing. Intergenerational Māori enterprise models demonstrate that financial durability, ecological stewardship, and social wellbeing reinforce each other over long horizons."
+                    }
+                ]
+            },
+            {
+                id: 10,
+                title: "10. Bloom: Venture Strategy & Systems Leadership",
+                icon: "👑",
+                subject: "Product-Market Fit, Equity & Ethical Strategy",
+                soloStage: "SOLO Extended Abstract · Excellence",
+                characterId: "svg-kakapo",
+                questions: [
+                    {
+                        conceptId: 46,
+                        conceptTitle: "Value Proposition & Product-Market Fit Validation",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "A student venture team builds a sophisticated mobile app for six months in secret before interviewing any target customers, only to discover users already solve the problem free via spreadsheets. What strategic error occurred?",
+                        visualHTML: "📱",
+                        options: [
+                            "Skipping lean problem validation and Minimum Viable Product (MVP) testing locked capital into a product lacking verified product-market fit.",
+                            "Failing to file an international patent before writing the first line of mobile code.",
+                            "Setting the subscription price too low to cover initial cloud-hosting invoices."
+                        ],
+                        correctAnswer: "Skipping lean problem validation and Minimum Viable Product (MVP) testing locked capital into a product lacking verified product-market fit.",
+                        hint: "Identify the fatal sequence flaw—when should willingness to switch and pay be tested relative to full engineering build-out?",
+                        successMsg: "Crucial entrepreneurial discipline. Validating pain points and willingness to pay via rapid MVPs prevents sinking scarce capital into solutions nobody will adopt."
+                    },
+                    {
+                        conceptId: 47,
+                        conceptTitle: "Bootstrapping vs. Venture Equity Dilution",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "A profitable clean-water hardware founder is offered $500,000 for 35% equity early on, or can bootstrap via $200,000 in customer pre-orders and R&D grants before raising later at a higher valuation. What trade-off governs this choice?",
+                        visualHTML: "📊",
+                        options: [
+                            "Speed and network access now versus heavy early ownership dilution—proving traction first sharply lowers the equity cost of capital.",
+                            "Taking early equity is always inferior because outside investors cannot add governance or export networks.",
+                            "Customer pre-orders count as permanent debt that dilutes founder voting control on the board."
+                        ],
+                        correctAnswer: "Speed and network access now versus heavy early ownership dilution—proving traction first sharply lowers the equity cost of capital.",
+                        hint: "Weigh what the founder gives up forever (35% of future enterprise value) against the urgency of speed-to-market.",
+                        successMsg: "Sophisticated capital strategy. Equity is the most expensive form of capital if a venture succeeds—de-risking traction via non-dilutive pre-orders preserves ownership unless rapid market capture is vital."
+                    },
+                    {
+                        conceptId: 48,
+                        conceptTitle: "Evidence-Based Pitching & Pivot Discipline",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "Pilot data shows a youth tutoring platform earns weak uptake from individual families, but high schools eagerly offer annual institutional licences. Facing investor questions, what separates disciplined entrepreneurship from stubbornness?",
+                        visualHTML: "🧭",
+                        options: [
+                            "Executing an evidence-led pivot toward B2B school licensing—retaining the core mission while adapting the business model to validated demand.",
+                            "Doubling consumer ad spend to prove the original business plan was right regardless of conversion metrics.",
+                            "Shutting down the venture immediately because the initial customer segment did not convert."
+                        ],
+                        correctAnswer: "Executing an evidence-led pivot toward B2B school licensing—retaining the core mission while adapting the business model to validated demand.",
+                        hint: "Distinguish commitment to solving a real problem from blind attachment to an unvalidated distribution channel.",
+                        successMsg: "Exemplary strategic adaptability. Evidence-based pivoting treats hypotheses as testable models—redeploying scarce capital toward segments showing strong organic pull."
+                    },
+                    {
+                        conceptId: 49,
+                        conceptTitle: "Ethical Stakeholder Governance & Tikanga",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "An AI hiring tool trained on historical corporate records speeds recruitment 40% but systematically downgrades applicants from underrepresented regions. What does principled stakeholder governance require before deployment?",
+                        visualHTML: "⚖️",
+                        options: [
+                            "Halting deployment to audit bias, ensure transparent accountability, and uphold tikanga and human-rights standards rather than outsourcing harm to an algorithm.",
+                            "Deploying immediately because algorithmic efficiency gains automatically outweigh distributional fairness concerns.",
+                            "Hiding the scoring criteria from applicants so the firm avoids public debate over historical data."
+                        ],
+                        correctAnswer: "Halting deployment to audit bias, ensure transparent accountability, and uphold tikanga and human-rights standards rather than outsourcing harm to an algorithm.",
+                        hint: "Consider legal liability, talent-pool loss, and ethical accountability when automated systems codify historical bias.",
+                        successMsg: "Principled leadership. Ethical governance and tikanga demand active oversight of algorithmic bias—protecting human dignity, legal compliance, and long-term talent competitiveness."
+                    },
+                    {
+                        conceptId: 50,
+                        conceptTitle: "Systems Entrepreneurship & Policy Feedback Loops",
+                        soloLevel: "SOLO Extended Abstract · Excellence",
+                        instruction: "A circular-packaging venture designs reusable crates for Aotearoa supermarkets, partners with regional councils on return hubs, and publishes open-source logistics data to lift industry standards. Why does this create systemic impact?",
+                        visualHTML: "👑",
+                        options: [
+                            "It aligns commercial viability, shared infrastructure, and open ecosystem incentives—shifting the entire market architecture rather than operating an isolated niche.",
+                            "Publishing open logistics data eliminates the need for positive unit margins in the core business.",
+                            "Systemic change can only occur through central government legislation, never through private-public venture collaboration."
+                        ],
+                        correctAnswer: "It aligns commercial viability, shared infrastructure, and open ecosystem incentives—shifting the entire market architecture rather than operating an isolated niche.",
+                        hint: "Look beyond a single firm's product: how do shared return hubs and open standards transform incentives across the whole industry?",
+                        successMsg: "Tino pai! Like the kererū dispersing seeds across the forest canopy, systems entrepreneurship aligns unit economics with open ecosystem incentives—redefining market standards for good."
+                    }
+                ]
+            }
+        ];
+
+        /* =====================================================================
+           5. CANOPY CELEBRATION CONFETTI & UI RENDERING
+           ===================================================================== */
+        function burstCanopyConfetti(x, y) {
+            const symbols = ['🌿', '✨', '📊', '💎', '⚖️'];
+            for (let i = 0; i < 16; i++) {
+                const particle = document.createElement('div');
+                particle.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+                particle.className = 'particle';
+                particle.style.left = `${x}px`;
+                particle.style.top = `${y}px`;
+
+                const angle = Math.random() * Math.PI * 2;
+                const velocity = 55 + Math.random() * 115;
+                particle.style.setProperty('--tx', `calc(-50% + ${Math.cos(angle) * velocity}px)`);
+                particle.style.setProperty('--ty', `calc(-50% + ${Math.sin(angle) * velocity}px)`);
+                particle.style.setProperty('--rot', `${Math.round((Math.random() - 0.5) * 200)}deg`);
+
+                document.body.appendChild(particle);
+                setTimeout(() => particle.remove(), 950);
+            }
+        }
+
+        function setFieldClueBanner(mode, label, text) {
+            const banner = document.getElementById('field-clue-banner');
+            const labelEl = document.getElementById('field-clue-label');
+            const textEl = document.getElementById('field-clue-text');
+            if (!banner || !labelEl || !textEl) return;
+
+            if (mode === 'hidden') {
+                hideFieldClueBanner();
+                return;
+            }
+
+            banner.classList.remove('hidden', 'bg-amber-50', 'border-amber-400', 'text-amber-950', 'bg-emerald-50', 'border-emerald-600', 'text-emerald-950');
+            if (mode === 'hint') {
+                banner.classList.add('bg-amber-50', 'border-amber-400', 'text-amber-950');
+                labelEl.className = 'text-xs font-extrabold uppercase tracking-wider mb-1 text-amber-800';
+            } else {
+                banner.classList.add('bg-emerald-50', 'border-emerald-600', 'text-emerald-950');
+                labelEl.className = 'text-xs font-extrabold uppercase tracking-wider mb-1 text-emerald-800';
+            }
+            labelEl.innerText = label;
+            textEl.innerText = text;
+        }
+
+        function renderHub() {
+            const container = document.getElementById('map-nodes');
+            if (!container) return;
+            container.innerHTML = '';
+
+            levelsData.forEach(level => {
+                const isLocked = !GameState.qaUnlockAll && level.id > GameState.unlockedLevel;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `game-btn p-4 sm:p-5 rounded-2xl border-2 text-left flex items-center gap-3.5 sm:gap-4 w-full ${
+                    isLocked
+                        ? 'bg-slate-200/80 border-slate-300 level-locked text-slate-500'
+                        : 'bg-white/95 hover:bg-emerald-50/80 border-emerald-800/20 hover:border-emerald-700/45'
+                }`;
+
+                const soloPillClass = level.id <= 2
+                    ? 'bg-emerald-100 text-emerald-900'
+                    : level.id <= 8
+                        ? 'bg-teal-100 text-teal-900'
+                        : 'bg-fuchsia-100 text-fuchsia-950';
+
+                btn.innerHTML = `
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl flex items-center justify-center text-2xl sm:text-3xl shrink-0 ${isLocked ? 'bg-slate-300/70' : 'bg-emerald-50 border border-emerald-700/20'}">${isLocked ? '🔒' : level.icon}</div>
+                    <div class="flex-1 min-w-0">
+                        <div class="text-base sm:text-lg text-slate-900 truncate serif-heading">${level.title}</div>
+                        <div class="text-xs sm:text-sm font-semibold mt-0.5 ${isLocked ? 'text-slate-500' : 'text-emerald-800'} truncate">${isLocked ? 'Complete prior module to unlock' : level.subject}</div>
+                        <div class="mt-1.5 inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full ${isLocked ? 'bg-slate-300 text-slate-600' : soloPillClass}">${level.soloStage}</div>
+                    </div>
+                `;
+
+                if (!isLocked) {
+                    btn.onclick = () => {
+                        if (GameState.isTransitioning) return;
+                        loadLevel(level, false);
+                    };
+                }
+                container.appendChild(btn);
+            });
+        }
+
+        function returnToHub() {
+            hideLoadingOverlayImmediate();
+            hideFieldClueBanner();
+            stopSpeech();
+            GameState.currentScreen = 'hub';
+            const levelScreen = document.getElementById('screen-level');
+            const hubScreen = document.getElementById('screen-hub');
+            if (levelScreen) {
+                levelScreen.classList.remove('slide-in-right');
+                levelScreen.classList.add('slide-out-right');
+            }
+            if (hubScreen) {
+                hubScreen.classList.remove('slide-out-left');
+                hubScreen.classList.add('slide-in-right');
+            }
+            renderHub();
+        }
+
+        function loadLevel(level, isNextQuestion = false) {
+            if (!level) return;
+            GameState.currentLevelObj = level;
+            GameState.currentScreen = 'level';
+            GameState.isTransitioning = false;
+
+            if (!isNextQuestion) {
+                GameState.currentQuestionIndex = 0;
+                const hubScreen = document.getElementById('screen-hub');
+                const levelScreen = document.getElementById('screen-level');
+                if (hubScreen) {
+                    hubScreen.classList.remove('slide-in-right');
+                    hubScreen.classList.add('slide-out-left');
+                }
+                if (levelScreen) {
+                    levelScreen.classList.remove('slide-out-right');
+                    levelScreen.classList.add('slide-in-right');
+                }
+            }
+
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+            if (!currentQ) return;
+
+            // Render 5 diamond milestone indicators (◆)
+            const progressContainer = document.getElementById('level-progress');
+            if (progressContainer) {
+                progressContainer.innerHTML = '';
+                for (let i = 0; i < level.questions.length; i++) {
+                    const token = document.createElement('span');
+                    token.innerText = '◆';
+                    token.className = `text-xs sm:text-base font-bold ${i <= GameState.currentQuestionIndex ? 'milestone-filled' : 'milestone-empty'}`;
+                    progressContainer.appendChild(token);
+                }
+            }
+
+            // Populate metadata badges & case brief
+            const conceptBadge = document.getElementById('concept-badge');
+            const soloBadge = document.getElementById('solo-badge');
+            if (conceptBadge) conceptBadge.innerText = `Concept #${currentQ.conceptId} · ${currentQ.conceptTitle}`;
+            if (soloBadge) soloBadge.innerText = currentQ.soloLevel;
+
+            const instrEl = document.getElementById('level-instruction');
+            if (instrEl) instrEl.innerText = currentQ.instruction;
+
+            const visualEl = document.getElementById('level-visual');
+            if (visualEl) visualEl.innerHTML = currentQ.visualHTML;
+
+            const charEl = document.getElementById('level-character');
+            if (charEl) {
+                if (level.characterId === 'svg-kereru') {
+                    charEl.innerHTML = getScopedKereruSvg('level-kereru');
+                } else {
+                    const tpl = document.getElementById(level.characterId);
+                    if (tpl) charEl.innerHTML = tpl.innerHTML;
+                }
+                charEl.className = 'z-10 transform origin-bottom filter drop-shadow-lg animate-float';
+            }
+
+            hideFieldClueBanner();
+
+            // Render Fisher-Yates shuffled options with dedicated 1-tap TTS buttons
+            const optionsContainer = document.getElementById('level-options');
+            if (optionsContainer) {
+                optionsContainer.innerHTML = '';
+                const shuffledOptions = shuffleArray(currentQ.options);
+                const cardPalettes = [
+                    'bg-emerald-50/95 border-emerald-700/30 text-slate-900 hover:bg-emerald-100/80',
+                    'bg-teal-50/95 border-teal-700/30 text-slate-900 hover:bg-teal-100/80',
+                    'bg-fuchsia-50/85 border-fuchsia-900/25 text-slate-900 hover:bg-fuchsia-100/75'
+                ];
+
+                shuffledOptions.forEach((optText, idx) => {
+                    const row = document.createElement('div');
+                    row.className = 'flex items-stretch gap-2 sm:gap-2.5 w-full';
+
+                    const answerBtn = document.createElement('button');
+                    answerBtn.type = 'button';
+                    answerBtn.className = `option-answer-btn game-btn ${cardPalettes[idx % cardPalettes.length]} font-semibold text-sm sm:text-base lg:text-lg py-3.5 px-4 sm:py-4 sm:px-5 rounded-2xl border-2 flex-1 min-h-[78px] sm:min-h-[84px] whitespace-normal break-words leading-snug flex items-center justify-start text-left`;
+                    answerBtn.innerHTML = `<span class="relative z-10">${optText}</span>`;
+                    answerBtn.onclick = () => checkAnswer(optText, level, answerBtn);
+
+                    const ttsOptionBtn = document.createElement('button');
+                    ttsOptionBtn.type = 'button';
+                    ttsOptionBtn.className = 'option-tts-btn game-btn bg-white hover:bg-emerald-50 border-emerald-800/25 text-emerald-900 rounded-2xl border-2 px-3 sm:px-4 flex items-center justify-center text-lg sm:text-xl shrink-0';
+                    ttsOptionBtn.title = 'Listen to this option';
+                    ttsOptionBtn.setAttribute('aria-label', 'Listen to option: ' + optText);
+                    ttsOptionBtn.innerText = '🔊';
+                    ttsOptionBtn.onclick = (e) => {
+                        e.stopPropagation();
+                        if (GameState.isTransitioning) return;
+                        speak(optText, null, answerBtn);
+                    };
+
+                    row.appendChild(answerBtn);
+                    row.appendChild(ttsOptionBtn);
+                    optionsContainer.appendChild(row);
+                });
+            }
+
+            const playArea = document.getElementById('level-playarea');
+            if (playArea) playArea.scrollTop = 0;
+
+            // Rule 4: Auto-read prompt on load (respecting Redundancy-Effect Auto-Read control)
+            if (GameState.autoReadEnabled) {
+                speak(currentQ.instruction, null, document.getElementById('instruction-box'));
+            }
+        }
+
+        function checkAnswer(selected, level, btnElement) {
+            if (GameState.isTransitioning) return;
+            const currentQ = level.questions[GameState.currentQuestionIndex];
+            if (!currentQ) return;
+
+            const allAnswerBtns = document.querySelectorAll('#level-options .option-answer-btn');
+            const allTtsBtns = document.querySelectorAll('#level-options .option-tts-btn');
+
+            if (selected === currentQ.correctAnswer) {
+                GameState.isTransitioning = true;
+                SoundManager.playSuccess();
+
+                allAnswerBtns.forEach(b => { b.disabled = true; });
+                allTtsBtns.forEach(b => { b.disabled = true; });
+
+                btnElement.className = 'option-answer-btn game-btn bg-[#065f46] border-emerald-800 text-white font-bold text-sm sm:text-base lg:text-lg py-3.5 px-4 sm:py-4 sm:px-5 rounded-2xl border-2 flex-1 min-h-[78px] sm:min-h-[84px] whitespace-normal break-words leading-snug flex items-center justify-start text-left shadow-lg scale-[1.01]';
+
+                const rect = btnElement.getBoundingClientRect();
+                burstCanopyConfetti(rect.left + rect.width / 2, rect.top + rect.height / 2);
+
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float', 'error-shake');
+                    charEl.classList.add('animate-composed-settle');
+                }
+
+                // Dual-Coded Principle Synthesis in #field-clue-banner + Spoken Audio
+                setFieldClueBanner('synthesis', '✅ Principle Synthesis', currentQ.successMsg);
+
+                const advanceStep = () => {
+                    if (GameState.currentScreen !== 'level') {
+                        hideLoadingOverlayImmediate();
+                        return;
+                    }
+
+                    if (GameState.currentQuestionIndex < level.questions.length - 1) {
+                        const loader = document.getElementById('loading-overlay');
+                        if (loader) {
+                            loader.classList.remove('hidden', 'pointer-events-none');
+                            loader.classList.add('flex', 'pointer-events-auto');
+                            loadingFadeTimer = setTimeout(() => loader.classList.remove('opacity-0'), 15);
+                        }
+
+                        levelTransitionTimer = setTimeout(() => {
+                            if (GameState.currentScreen !== 'level') {
+                                hideLoadingOverlayImmediate();
+                                return;
+                            }
+                            GameState.currentQuestionIndex++;
+                            loadLevel(level, true);
+                            if (loader) {
+                                loader.classList.add('opacity-0');
+                                loader.classList.remove('pointer-events-auto');
+                                loader.classList.add('pointer-events-none');
+                                loadingFadeTimer = setTimeout(() => {
+                                    loader.classList.add('hidden');
+                                    loader.classList.remove('flex');
+                                }, 240);
+                            }
+                        }, 800);
+                    } else {
+                        GameState.isTransitioning = false;
+                        if (level.id === levelsData.length) {
+                            const modal = document.getElementById('modal-finale');
+                            const box = document.getElementById('finale-box');
+                            if (modal) modal.classList.remove('hidden');
+                            if (box) setTimeout(() => box.classList.remove('scale-95'), 15);
+                            speak("Tino Pai Rawa Atu! You completed all 50 senior secondary Economics and Business case briefs across Aotearoa and global markets.");
+                        } else {
+                            if (GameState.unlockedLevel === level.id) GameState.unlockedLevel++;
+                            const modal = document.getElementById('modal-success');
+                            const box = document.getElementById('success-box');
+                            const titleEl = document.getElementById('success-title');
+                            if (titleEl) titleEl.innerText = `Ka pai! Module ${level.id} Complete`;
+                            if (modal) modal.classList.remove('hidden');
+                            if (box) setTimeout(() => box.classList.remove('scale-95'), 15);
+                            speak(`Ka pai! Module ${level.id} complete. The next module is now unlocked.`);
+                        }
+                    }
+                };
+
+                speak(currentQ.successMsg, advanceStep, btnElement);
+            } else {
+                SoundManager.playError();
+
+                const originalClass = btnElement.className;
+                btnElement.className = 'option-answer-btn game-btn bg-[#881337] border-rose-900 text-white font-semibold text-sm sm:text-base lg:text-lg py-3.5 px-4 sm:py-4 sm:px-5 rounded-2xl border-2 flex-1 min-h-[78px] sm:min-h-[84px] whitespace-normal break-words leading-snug flex items-center justify-start text-left error-shake';
+                setTimeout(() => {
+                    if (!GameState.isTransitioning) btnElement.className = originalClass;
+                }, 650);
+
+                const charEl = document.getElementById('level-character');
+                if (charEl) {
+                    charEl.classList.remove('animate-float');
+                    void charEl.offsetWidth;
+                    charEl.classList.add('error-shake');
+                    setTimeout(() => {
+                        charEl.classList.remove('error-shake');
+                        if (!GameState.isTransitioning) charEl.classList.add('animate-float');
+                    }, 380);
+                }
+
+                // Dual-Coded Analytical Hint in #field-clue-banner + Spoken Audio
+                setFieldClueBanner('hint', '🧭 Analytical Hint — Re-examine the Variables', currentQ.hint);
+                speak(`Re-examine the variables. ${currentQ.hint}`, null, document.getElementById('instruction-box'));
+            }
+        }
+
+        /* =====================================================================
+           6. INITIALISATION & SINGLE-BOUND EVENT LISTENERS
+           ===================================================================== */
+        window.onload = () => {
+            // Mount uniquely gradient-scoped flagship Kererū SVGs into Hub & Finale
+            const hubKereru = document.getElementById('hub-kereru-mini');
+            const finaleKereru = document.getElementById('finale-kereru');
+            if (hubKereru) hubKereru.innerHTML = getScopedKereruSvg('mini-kereru');
+            if (finaleKereru) finaleKereru.innerHTML = getScopedKereruSvg('finale-kereru');
+
+            // Back to Module Map button (Mid-speech & mid-transition safe escape)
+            document.getElementById('btn-back')?.addEventListener('click', () => {
+                SoundManager.playClick();
+                returnToHub();
+            });
+
+            // Success Modal Return button
+            document.getElementById('btn-next')?.addEventListener('click', () => {
+                if (GameState.isTransitioning) return;
+                SoundManager.playClick();
+                stopSpeech();
+                document.getElementById('success-box')?.classList.add('scale-95');
+                setTimeout(() => {
+                    document.getElementById('modal-success')?.classList.add('hidden');
+                    returnToHub();
+                }, 160);
+            });
+
+            // Finale Restart button (cleanly resets unlockedLevel & qaUnlockAll)
+            document.getElementById('btn-restart')?.addEventListener('click', () => {
+                if (GameState.isTransitioning) return;
+                SoundManager.playClick();
+                stopSpeech();
+                document.getElementById('finale-box')?.classList.add('scale-95');
+                setTimeout(() => {
+                    document.getElementById('modal-finale')?.classList.add('hidden');
+                    GameState.unlockedLevel = 1;
+                    GameState.qaUnlockAll = false;
+                    resetQaUnlockButton();
+                    returnToHub();
+                }, 160);
+            });
+
+            // Top-bar Read Aloud / Stop Toggle (Guarded against isTransitioning)
+            document.getElementById('btn-speech')?.addEventListener('click', () => {
+                if (GameState.isTransitioning) return;
+                if (isSpeechActive) {
+                    stopSpeech();
+                    return;
+                }
+                if (GameState.currentScreen === 'hub') {
+                    const hubText = document.getElementById('hub-instruction')?.innerText || '';
+                    speak(hubText);
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    if (q) speak(q.instruction, null, document.getElementById('instruction-box'));
+                }
+            });
+
+            // Tap Case Brief card to replay prompt
+            document.getElementById('instruction-box')?.addEventListener('click', () => {
+                if (GameState.isTransitioning) return;
+                if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    if (q) speak(q.instruction, null, document.getElementById('instruction-box'));
+                }
+            });
+
+            // Speech Cadence toggle (1.04x Normal / 0.92x Steady / 1.18x Brisk)
+            document.getElementById('btn-speed')?.addEventListener('click', () => {
+                const mode = SpeechPacing.cycle();
+                const iconEl = document.getElementById('speed-icon');
+                const labelEl = document.getElementById('speed-label');
+                const btnEl = document.getElementById('btn-speed');
+                if (iconEl) iconEl.innerText = mode.icon;
+                if (labelEl) labelEl.innerText = mode.label;
+                if (btnEl) btnEl.title = mode.title;
+
+                if (GameState.isTransitioning) return;
+                if (GameState.currentScreen === 'hub') {
+                    const hubText = document.getElementById('hub-instruction')?.innerText || '';
+                    speak(hubText);
+                } else if (GameState.currentScreen === 'level' && GameState.currentLevelObj) {
+                    const q = GameState.currentLevelObj.questions[GameState.currentQuestionIndex];
+                    if (q) speak(q.instruction, null, document.getElementById('instruction-box'));
+                }
+            });
+
+            // Decoupled Music & SFX controls
+            document.getElementById('btn-music')?.addEventListener('click', () => SoundManager.toggleMusic());
+            document.getElementById('btn-sfx')?.addEventListener('click', () => SoundManager.toggleSfx());
+
+            // Educator Notes Modal (Guarded against isTransitioning)
+            document.getElementById('btn-educator')?.addEventListener('click', () => {
+                if (GameState.isTransitioning) return;
+                SoundManager.playClick();
+                stopSpeech();
+                loadVoices();
+                document.getElementById('modal-educator')?.classList.remove('hidden');
+                setTimeout(() => document.getElementById('educator-box')?.classList.remove('scale-95'), 15);
+            });
+
+            document.getElementById('btn-close-educator')?.addEventListener('click', () => {
+                SoundManager.playClick();
+                stopSpeech();
+                document.getElementById('educator-box')?.classList.add('scale-95');
+                setTimeout(() => document.getElementById('modal-educator')?.classList.add('hidden'), 160);
+            });
+
+            // Voice Selector & Test Voice inside Educator Notes
+            document.getElementById('voice-select')?.addEventListener('change', (e) => {
+                const idx = Number(e.target.value);
+                if (!Number.isNaN(idx) && rankedVoices[idx]) {
+                    currentVoice = rankedVoices[idx];
+                    updateVoiceUI();
+                }
+            });
+
+            document.getElementById('btn-test-voice')?.addEventListener('click', () => {
+                if (GameState.isTransitioning) return;
+                speak("Kia ora! Welcome to Kererū's Advanced Economics and Business Journey across Aotearoa, where scarcity, monetary policy, global trade, kaitiakitanga, and ethical tikanga unite. Ka pai!");
+            });
+
+            // Redundancy-Effect Auto-Read Checkbox
+            document.getElementById('toggle-autoread')?.addEventListener('change', (e) => {
+                GameState.autoReadEnabled = Boolean(e.target.checked);
+            });
+
+            // QA Unlock All 10 Modules toggle
+            document.getElementById('btn-qa-unlock')?.addEventListener('click', () => {
+                SoundManager.playClick();
+                GameState.qaUnlockAll = !GameState.qaUnlockAll;
+                resetQaUnlockButton();
+                renderHub();
+            });
+
+            // Clean delegated UI click pop (excluding speech, toggles, and answer buttons)
+            document.body.addEventListener('click', (e) => {
+                const btn = e.target.closest('.game-btn');
+                if (!btn) return;
+                const silentIds = [
+                    'btn-music', 'btn-sfx', 'btn-speech', 'btn-speed', 'btn-test-voice',
+                    'btn-back', 'btn-next', 'btn-restart', 'btn-educator',
+                    'btn-close-educator', 'btn-qa-unlock'
+                ];
+                if (!silentIds.includes(btn.id) && !btn.classList.contains('option-tts-btn') && !btn.classList.contains('option-answer-btn')) {
+                    SoundManager.playClick();
+                }
+            });
+
+            loadVoices();
+            resetQaUnlockButton();
+            renderHub();
+        };
+    </script>
+</body>
+</html>
